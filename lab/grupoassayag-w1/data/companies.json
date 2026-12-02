@@ -1,0 +1,738 @@
+{
+  "intro": {
+    "title": "Nossas empresas",
+    "lead": "Cada empresa tem sua marca, sua equipe e seus canais. Conheça o que fazem, para quem, e fale diretamente com cada uma.",
+    "structureNote": "Algumas marcas pertencem à mesma empresa: CO Supermercados, CO Imobiliária e CO Matcon são frentes da Casas do Óleo Ltda.; a Topázio é a marca da Via Certa Indústria."
+  },
+  "segments": [
+    {
+      "id": "combustiveis",
+      "name": "Combustíveis"
+    },
+    {
+      "id": "varejo",
+      "name": "Varejo alimentar"
+    },
+    {
+      "id": "industria",
+      "name": "Indústria"
+    },
+    {
+      "id": "distribuicao",
+      "name": "Distribuição"
+    },
+    {
+      "id": "imobiliario",
+      "name": "Imobiliário e construção"
+    }
+  ],
+  "companies": [
+    {
+      "id": "postos-3000",
+      "name": "Postos 3000",
+      "level": "Empresa",
+      "entity": "Rede de Postos 3000 (razão social a confirmar)",
+      "segments": [
+        "combustiveis"
+      ],
+      "segmentLabel": "Combustíveis · varejo e frotas",
+      "summary": "Rede de postos de combustível com bandeira Shell em Manaus, com atendimento ao consumidor e soluções para empresas e frotas.",
+      "since": "Anos 1990",
+      "image": "[Fotografia da operação Postos 3000]",
+      "presentation": [
+        "Criada por Ralph Assayag nos anos 1990, a Postos 3000 é uma rede de postos de combustível amazonense, com unidades nos principais corredores viários de Manaus. Desde a origem opera com a bandeira Shell.",
+        "Além do abastecimento de veículos, a rede atende empresas conveniadas, frotas e operações que precisam abastecer máquinas, equipamentos e geradores. É hoje a maior empresa do grupo em faturamento, segundo Victor Assayag."
+      ],
+      "history": [
+        {
+          "year": "1993",
+          "text": "Ano de fundação indicado na apresentação institucional da rede, que começou com duas unidades."
+        },
+        {
+          "year": "2018",
+          "text": "Inauguração de uma nova unidade, segundo relato da gestão."
+        },
+        {
+          "year": "2025–2026",
+          "text": "Novo ciclo de expansão: a rede chega a sete unidades e inicia a construção da oitava."
+        }
+      ],
+      "activities": [
+        "Venda de combustíveis no varejo",
+        "Atendimento B2B por convênio",
+        "Gestão de frotas",
+        "Entregas de combustível em pequenos volumes"
+      ],
+      "products": [
+        "Combustíveis Shell, incluindo Shell V-Power",
+        "Lubrificantes Shell Helix e Rimula",
+        "Lojas de conveniência",
+        "Troca de óleo",
+        "Cartões e sistema de gestão de frotas",
+        "Shell Box"
+      ],
+      "structure": [
+        "Sete unidades em operação, em regime 24 horas",
+        "Caminhões próprios para entrega a clientes conveniados",
+        "Equipe comercial dedicada a convênios"
+      ],
+      "geography": "Manaus, Amazonas",
+      "units": [
+        {
+          "name": "Posto 3000 D — Djalma Batista",
+          "address": "Av. Djalma Batista, 3000 · Chapada"
+        },
+        {
+          "name": "Posto 3000 C — Constantino",
+          "address": "Av. Constantino Nery, 1255 · São Geraldo"
+        },
+        {
+          "name": "Posto 3001 — Torquato / AM-010",
+          "address": "Av. Torquato Tapajós, 15853 · Lago Azul"
+        },
+        {
+          "name": "Posto 3002 — Ponta Negra",
+          "address": "Av. Coronel Teixeira, 7077 · Nova Esperança"
+        },
+        {
+          "name": "Posto 3003 — Manaus Moderna",
+          "address": "Av. Lourenço da Silva Braga, 2235 · Cachoeirinha"
+        },
+        {
+          "name": "Posto 3004 — Torquato Tapajós",
+          "address": "Av. Torquato Tapajós, 7033 · Tarumã"
+        },
+        {
+          "name": "Posto 3005 — Torres",
+          "address": "Av. Gov. José Lindoso, 2741 · Parque 10 de Novembro"
+        },
+        {
+          "name": "Posto 3006 — Colônia dos Japoneses",
+          "address": "Em construção · abertura prevista para o 1º trimestre de 2027"
+        }
+      ],
+      "gallery": [
+        "[Fachada de unidade Postos 3000]",
+        "[Pista de abastecimento com bandeira Shell]",
+        "[Caminhão de entrega a conveniados]",
+        "[Loja de conveniência]"
+      ],
+      "indicators": [
+        {
+          "value": "7",
+          "label": "unidades em operação",
+          "ref": "Dezembro de 2026",
+          "status": "DOCUMENTADO"
+        },
+        {
+          "value": "1",
+          "label": "unidade em construção",
+          "ref": "Previsão: 1º trimestre de 2027",
+          "status": "DOCUMENTADO"
+        },
+        {
+          "value": "24h",
+          "label": "funcionamento das unidades",
+          "ref": "Site oficial",
+          "status": "DOCUMENTADO"
+        }
+      ],
+      "links": [
+        {
+          "label": "postos3000.com.br",
+          "url": "https://postos3000.com.br",
+          "type": "Website oficial",
+          "status": "VERIFICADO"
+        }
+      ],
+      "contacts": [
+        {
+          "label": "Atendimento comercial",
+          "value": "Pelo formulário do site oficial",
+          "status": "VERIFICADO"
+        }
+      ],
+      "notes": [
+        {
+          "type": "documentado",
+          "text": "Unidades, endereços e regime 24h: postos3000.com.br, consultado em 02/12/2026. Sete unidades + uma em obra também constam do texto de Victor."
+        },
+        {
+          "type": "pendente",
+          "text": "Ano de fundação: 1993 na apresentação institucional [2022]; “anos 1990” no texto de Victor. Confirmar o ano oficial."
+        },
+        {
+          "type": "pendente",
+          "text": "Razão social e CNPJ não confirmados. A apresentação antiga cita “Posto 3000 Ltda”."
+        },
+        {
+          "type": "decisao",
+          "text": "Indicadores de volume (abastecimentos, litros) aparecem com valores conflitantes nas reuniões de 2025 e não foram usados."
+        },
+        {
+          "type": "decisao",
+          "text": "“Maior faturamento do grupo” é declaração de Victor (kickoff 11/11/2026). Confirmar se pode ser publicada."
+        }
+      ],
+      "audience": "Motoristas, empresas conveniadas e frotas"
+    },
+    {
+      "id": "petromar-4000",
+      "name": "Petromar 4000",
+      "level": "Empresa",
+      "entity": "Comércio de Combustível e Derivado de Petróleo 4.000 Ltda. (a conferir)",
+      "segments": [
+        "combustiveis"
+      ],
+      "segmentLabel": "Combustíveis · abastecimento fluvial",
+      "summary": "Abastecimento de embarcações com diesel e gasolina diretamente nos rios da região de Manaus, com operação voltada a empresas.",
+      "since": "2024–2025",
+      "image": "[Fotografia da embarcação de abastecimento Petromar 4000]",
+      "presentation": [
+        "A Petromar 4000 leva combustível até as embarcações, diretamente no rio. Atende embarcações, marinas, pontões e empresas com base própria de abastecimento, com pedidos imediatos ou programados.",
+        "A operação nasceu da experiência dos Postos 3000 com entregas de diesel a empresas conveniadas e se especializou no modal fluvial, com autorização da ANP como Transportador-Revendedor-Retalhista na Navegação Interior (TRRNI)."
+      ],
+      "history": [
+        {
+          "year": "2024",
+          "text": "Autorizações da ANP para transporte aquaviário e para atuação como TRRNI (outubro e novembro)."
+        },
+        {
+          "year": "2025",
+          "text": "Início das operações comerciais e rebranding da marca, com foco exclusivo no abastecimento fluvial."
+        }
+      ],
+      "activities": [
+        "Abastecimento fluvial de embarcações",
+        "Pedidos imediatos e programados",
+        "Atendimento B2B"
+      ],
+      "products": [
+        "Diesel",
+        "Gasolina"
+      ],
+      "structure": [
+        "Embarcação própria de abastecimento",
+        "Tripulação treinada",
+        "Escritório na Rua Delfim de Souza, 125, Raiz"
+      ],
+      "geography": "Rios da região de Manaus, Amazonas",
+      "units": [],
+      "gallery": [
+        "[Embarcação de abastecimento no rio]",
+        "[Abastecimento em marina ou pontão]",
+        "[Tripulação em operação]"
+      ],
+      "indicators": [],
+      "links": [
+        {
+          "label": "petromar4000.com.br",
+          "url": "https://petromar4000.com.br",
+          "type": "Website oficial",
+          "status": "VERIFICADO"
+        },
+        {
+          "label": "@petromar.4000",
+          "url": "https://www.instagram.com/petromar.4000",
+          "type": "Instagram",
+          "status": "VERIFICADO"
+        }
+      ],
+      "contacts": [
+        {
+          "label": "E-mail",
+          "value": "contato@petromar4000.com.br",
+          "href": "mailto:contato@petromar4000.com.br",
+          "status": "VERIFICADO"
+        }
+      ],
+      "notes": [
+        {
+          "type": "documentado",
+          "text": "Serviços e canais: petromar4000.com.br, consultado em 02/12/2026."
+        },
+        {
+          "type": "decisao",
+          "text": "Diretriz de março de 2025: divulgar apenas o modal fluvial. Nenhuma operação terrestre é atribuída à marca."
+        },
+        {
+          "type": "pendente",
+          "text": "Atos ANP (SIM-ANP nº 665/2024 e SDL-ANP nº 696/2024) reproduzidos pelo usuário; atos originais e vigência não conferidos."
+        },
+        {
+          "type": "pendente",
+          "text": "Data formal de constituição e início das operações. Não usar “desde 1991” (referente não confirmado)."
+        }
+      ],
+      "audience": "Embarcações, marinas, pontões e empresas com base própria de abastecimento"
+    },
+    {
+      "id": "co-supermercados",
+      "name": "CO Supermercados",
+      "level": "Marca da Casas do Óleo Ltda.",
+      "entity": "Casas do Óleo Ltda.",
+      "segments": [
+        "varejo"
+      ],
+      "segmentLabel": "Varejo alimentar",
+      "summary": "Rede de supermercados de Manaus herdeira das Casas do Óleo, com cinco unidades em funcionamento.",
+      "since": "1946 (empresa) · 1968 (primeiro supermercado)",
+      "image": "[Fachada de uma unidade do CO Supermercados]",
+      "presentation": [
+        "O CO Supermercados é a marca de varejo da Casas do Óleo Ltda., a empresa mais antiga do grupo, registrada desde 1946 na Junta Comercial do Amazonas. Para Manaus, foi a Casa dos Óleos, depois as Casas do Óleo e, mais tarde, o C.O.",
+        "Depois de chegar a 17 lojas nos anos 1990, a rede voltou a abrir unidades a partir de 2016. Hoje são cinco supermercados em Manaus, com compras também por aplicativo de entrega."
+      ],
+      "history": [
+        {
+          "year": "1946",
+          "text": "Fundação da Hanan & Cia., registro nº 277 — o mesmo da empresa atual."
+        },
+        {
+          "year": "1968",
+          "text": "Inauguração do supermercado da Joaquim Nabuco."
+        },
+        {
+          "year": "1985",
+          "text": "Inauguração do Hipermercado da Djalma Batista, o “Hiper CO”."
+        },
+        {
+          "year": "1996",
+          "text": "17 lojas listadas no contrato social, o maior número da série."
+        },
+        {
+          "year": "2016–2026",
+          "text": "Reabertura de lojas: Compensa, Nova Cidade, Vieiralves e Redenção."
+        }
+      ],
+      "activities": [
+        "Supermercados de bairro",
+        "Compras por aplicativo de entrega",
+        "Programa de relacionamento com clientes"
+      ],
+      "products": [
+        "Mercearia, hortifrúti, açougue e padaria (a confirmar)",
+        "Clube Família CO +",
+        "CO Japonês — delivery de comida japonesa"
+      ],
+      "structure": [
+        "Cinco unidades em Manaus",
+        "Sede administrativa na Raiz desde 1976"
+      ],
+      "geography": "Manaus, Amazonas",
+      "units": [
+        {
+          "name": "Raiz",
+          "address": "Rua Delfim de Souza, 125 · sede desde 1976"
+        },
+        {
+          "name": "Compensa",
+          "address": "Av. Cel. Cyrillo Neves, 11B · desde 2016"
+        },
+        {
+          "name": "Nova Cidade",
+          "address": "Rua Sadah, 23 · desde 2024"
+        },
+        {
+          "name": "Vieiralves / Japonês",
+          "address": "Av. Rio Madeira, 534 · desde 2025"
+        },
+        {
+          "name": "Redenção",
+          "address": "Rua Campos Bravos, 367 · desde 2026"
+        }
+      ],
+      "gallery": [
+        "[Fachada histórica da Casa dos Óleos]",
+        "[Unidade Nova Cidade]",
+        "[Interior de loja atual]",
+        "[Hiper CO da Djalma Batista, 1985]"
+      ],
+      "indicators": [
+        {
+          "value": "5",
+          "label": "supermercados em Manaus",
+          "ref": "Novembro de 2026",
+          "status": "DOCUMENTADO"
+        },
+        {
+          "value": "1946",
+          "label": "ano de registro da empresa",
+          "ref": "Junta Comercial, nº 277",
+          "status": "DOCUMENTADO"
+        }
+      ],
+      "links": [
+        {
+          "label": "@supermercadosco",
+          "url": "https://www.instagram.com/supermercadosco/",
+          "type": "Instagram",
+          "status": "A CONFIRMAR"
+        },
+        {
+          "label": "linktr.ee/supermercados.co",
+          "url": "https://linktr.ee/supermercados.co",
+          "type": "Links oficiais",
+          "status": "A CONFIRMAR"
+        },
+        {
+          "label": "supermercadosco.com.br",
+          "url": "",
+          "type": "Website",
+          "status": "EM CONSTRUÇÃO"
+        }
+      ],
+      "contacts": [
+        {
+          "label": "Ofertas e atendimento",
+          "value": "WhatsApp publicado no Linktree da rede",
+          "status": "A CONFIRMAR"
+        }
+      ],
+      "notes": [
+        {
+          "type": "documentado",
+          "text": "Cinco unidades e endereços: revisão de Victor (17/11/2026) e levantamento dos contratos. O texto de Victor de novembro cita “4 unidades de mercado” — confirmar que a contagem correta é 5."
+        },
+        {
+          "type": "pendente",
+          "text": "Assinatura de marca “Desde 1964” não coincide com nenhum ato societário (1946, 1961, 1962, 1969). Definir qual data a marca usa publicamente."
+        },
+        {
+          "type": "pendente",
+          "text": "Categorias de produtos não documentadas; os itens marcados “a confirmar” são inferência e precisam de validação."
+        },
+        {
+          "type": "pendente",
+          "text": "Instagram e Linktree identificados em pesquisa de 03/11/2026; site oficial em construção (consulta em 02/12/2026)."
+        }
+      ],
+      "audience": "Consumidores em Manaus, nas lojas e por aplicativo de entrega"
+    },
+    {
+      "id": "co-imobiliaria",
+      "name": "CO Imobiliária",
+      "level": "Frente da Casas do Óleo Ltda.",
+      "entity": "Casas do Óleo Ltda. (a confirmar)",
+      "segments": [
+        "imobiliario"
+      ],
+      "segmentLabel": "Imobiliário",
+      "summary": "Frente imobiliária ligada à Casas do Óleo, responsável pela renda de aluguéis do patrimônio formado ao longo de oito décadas.",
+      "since": "A confirmar",
+      "image": "[Fotografia de imóvel do patrimônio da Casas do Óleo]",
+      "presentation": [
+        "A Casas do Óleo, empresa mais antiga do grupo, é também a de maior patrimônio. Além das unidades de supermercado, tem uma renda relevante de aluguéis de imóveis, segundo Victor Assayag.",
+        "A CO Imobiliária é a marca que identifica essa frente. Seu escopo de atuação — locação, administração de imóveis próprios ou atendimento ao público — ainda será definido para o website."
+      ],
+      "history": [],
+      "activities": [
+        "Locação de imóveis próprios (a confirmar)"
+      ],
+      "products": [],
+      "structure": [],
+      "geography": "Manaus, Amazonas",
+      "units": [],
+      "gallery": [
+        "[Imóvel do patrimônio da Casas do Óleo]"
+      ],
+      "indicators": [],
+      "links": [],
+      "contacts": [],
+      "notes": [
+        {
+          "type": "documentado",
+          "text": "Kickoff de 11/11/2026: Victor agrupa “CO, supermercados, imobiliária e Matcon” sob a Casas do Óleo e cita a imobiliária como marca que pode receber melhorias. Texto de Victor: “renda relevante de aluguéis”."
+        },
+        {
+          "type": "pendente",
+          "text": "CO Imobiliária atende o público externo ou administra só imóveis do grupo? Há corretagem, venda ou incorporação?"
+        },
+        {
+          "type": "pendente",
+          "text": "Canais, endereço de atendimento e responsáveis não identificados."
+        }
+      ],
+      "audience": "A confirmar"
+    },
+    {
+      "id": "co-matcon",
+      "name": "CO Matcon",
+      "level": "Frente da Casas do Óleo Ltda.",
+      "entity": "Casas do Óleo Ltda. (a confirmar)",
+      "segments": [
+        "imobiliario"
+      ],
+      "segmentLabel": "Materiais de construção",
+      "summary": "Frente da Casas do Óleo ligada a materiais de construção. Conteúdo em levantamento.",
+      "since": "A confirmar",
+      "image": "[Fotografia da operação CO Matcon]",
+      "presentation": [
+        "A CO Matcon é citada pela gestão do grupo como parte da Casas do Óleo, ao lado dos supermercados e da imobiliária. A atuação em materiais de construção tem antecedentes na própria história da empresa, cujo objeto social incluía ferragens e material de construção desde 1969.",
+        "As informações sobre a operação atual ainda serão levantadas com a equipe."
+      ],
+      "history": [
+        {
+          "year": "1969",
+          "text": "O objeto social da Casas do Óleo passa a incluir ferragens e material de construção."
+        },
+        {
+          "year": "2022",
+          "text": "Notícia da CDL Manaus registra a inauguração de um Home Center C.O na Djalma Batista (vínculo com a CO Matcon a confirmar)."
+        }
+      ],
+      "activities": [],
+      "products": [],
+      "structure": [],
+      "geography": "Manaus, Amazonas",
+      "units": [],
+      "gallery": [
+        "[Operação CO Matcon]"
+      ],
+      "indicators": [],
+      "links": [],
+      "contacts": [],
+      "notes": [
+        {
+          "type": "pendente",
+          "text": "Nome e grafia: a transcrição do kickoff registra “Matcom” e “maticon”. Confirmar “CO Matcon”."
+        },
+        {
+          "type": "pendente",
+          "text": "O Home Center C.O (CDL, 05/05/2022) é a mesma operação? Continua ativo? Qual o endereço e o público?"
+        },
+        {
+          "type": "decisao",
+          "text": "Avaliar se a CO Matcon deve aparecer no site nesta fase ou apenas após o levantamento."
+        }
+      ],
+      "audience": "A confirmar"
+    },
+    {
+      "id": "topazio",
+      "name": "Topázio",
+      "level": "Marca da Via Certa Indústria",
+      "entity": "Via Certa Indústria e Comércio de Saneantes Ltda.",
+      "segments": [
+        "industria"
+      ],
+      "segmentLabel": "Indústria · produtos de limpeza",
+      "summary": "Indústria amazonense de produtos de limpeza para casa, fabricados em Manaus, no antigo prédio do Café Manaus.",
+      "since": "2023",
+      "image": "[Fotografia da estrutura industrial da Topázio]",
+      "presentation": [
+        "A Topázio fabrica em Manaus amaciante, desinfetante, detergente e lava-roupas líquido para uso doméstico. A marca pertence à Via Certa Indústria e Comércio de Saneantes Ltda., a antiga Indústria de Café Manaus, que mudou de nome e de atividade mantendo o mesmo CNPJ.",
+        "A fábrica funciona no prédio onde por décadas se produziu o Café Manaus. O nome foi sugerido por Lívio Assayag, inspirado na pedra preciosa."
+      ],
+      "history": [
+        {
+          "year": "Anos 1970–80",
+          "text": "A família assume o controle do Café Manaus, primeira indústria do grupo."
+        },
+        {
+          "year": "2023",
+          "text": "Licença de operação do IPAAM para a fabricação de saneantes; criação da Topázio em dezembro."
+        },
+        {
+          "year": "2024",
+          "text": "A Indústria de Café Manaus passa a se chamar Via Certa Indústria e Comércio de Saneantes."
+        },
+        {
+          "year": "2025",
+          "text": "Visitas institucionais da Suframa, da Afeam e de parlamentares à fábrica."
+        }
+      ],
+      "activities": [
+        "Fabricação de produtos saneantes de uso doméstico"
+      ],
+      "products": [
+        "Amaciante",
+        "Desinfetante",
+        "Detergente para louça",
+        "Lava-roupas líquido",
+        "Água sanitária"
+      ],
+      "structure": [
+        "Fábrica na Avenida Castelo Branco, Cachoeirinha, Manaus",
+        "Distribuição pela Via Certa Distribuidora"
+      ],
+      "geography": "Manaus e mercado amazonense",
+      "units": [
+        {
+          "name": "Fábrica Topázio",
+          "address": "Av. Castelo Branco · Cachoeirinha, Manaus"
+        }
+      ],
+      "gallery": [
+        "[Linha de produção da Topázio]",
+        "[Portfólio de produtos Topázio]",
+        "[Produtos Topázio no ponto de venda]"
+      ],
+      "indicators": [
+        {
+          "value": "+1.200",
+          "label": "pontos de venda",
+          "ref": "Texto de Victor, novembro de 2026",
+          "status": "PENDENTE DE VALIDAÇÃO"
+        }
+      ],
+      "links": [],
+      "contacts": [],
+      "notes": [
+        {
+          "type": "documentado",
+          "text": "Decreto Estadual nº 49.372/2024 (mudança de nome, mesmo CNPJ); IPAAM LO nº 267/2023; CDL Manaus (18/03 e 11/09/2025)."
+        },
+        {
+          "type": "pendente",
+          "text": "“+1.200 pontos de venda” e “crescimento de dois dígitos” vêm do texto de Victor. Confirmar número, data de referência e autorização para publicar."
+        },
+        {
+          "type": "pendente",
+          "text": "Água sanitária consta da licença de 2023; confirmar se está no portfólio atual."
+        },
+        {
+          "type": "pendente",
+          "text": "Não foi identificado site ou perfil oficial da Topázio. Existe algum canal a vincular?"
+        }
+      ],
+      "audience": "Consumidores, por meio do varejo amazonense"
+    },
+    {
+      "id": "via-certa",
+      "name": "Via Certa Distribuidora",
+      "level": "Empresa",
+      "entity": "Via Certa Distribuidora (razão social a confirmar)",
+      "segments": [
+        "distribuicao"
+      ],
+      "segmentLabel": "Distribuição",
+      "summary": "Distribuidora que leva ao varejo amazonense, de pequenos comércios a grandes redes, produtos da Topázio e de marcas parceiras.",
+      "since": "2001 (distribuição) · 2018 (nome atual)",
+      "image": "[Fotografia do centro de distribuição da Via Certa]",
+      "presentation": [
+        "A Via Certa Distribuidora nasceu da antiga indústria do Café Manaus, que passou a distribuir produtos de terceiros em 2001. Em 2018, com a venda das marcas de café à 3 Corações, a estrutura — prédio e caminhões — permaneceu com a família e a operação seguiu como distribuidora.",
+        "Hoje distribui no Amazonas as pilhas Panasonic, os biscoitos Dux, os salgadinhos Semalo e as escovas Fizz Pro, entre outros, além dos produtos de limpeza Topázio."
+      ],
+      "history": [
+        {
+          "year": "1956",
+          "text": "Origem da empresa predecessora, com o Café Du Bom, depois Café Manaus (antes da família)."
+        },
+        {
+          "year": "Fim dos anos 1970",
+          "text": "A família Assayag assume o controle do Café Manaus."
+        },
+        {
+          "year": "2001",
+          "text": "Início da distribuição de produtos de outras marcas."
+        },
+        {
+          "year": "2018",
+          "text": "Venda das marcas de café à 3 Corações e adoção do nome Via Certa Distribuidora."
+        }
+      ],
+      "activities": [
+        "Distribuição para o varejo",
+        "Exposição de produtos nos pontos de venda",
+        "Atendimento à capital e ao interior do Amazonas"
+      ],
+      "products": [
+        "Pilhas Panasonic",
+        "Biscoitos Dux",
+        "Salgadinhos Semalo",
+        "Escovas de dente Fizz Pro",
+        "Produtos Topázio"
+      ],
+      "structure": [
+        "Centro de distribuição de 5.000 m² (2022)",
+        "Frota própria de 20 caminhões (2022)",
+        "Mais de 25 agentes comerciais e 16 promotores (2022)"
+      ],
+      "geography": "Manaus e interior do Amazonas",
+      "units": [],
+      "gallery": [
+        "[Centro de distribuição]",
+        "[Frota de caminhões]",
+        "[Produtos distribuídos no ponto de venda]"
+      ],
+      "indicators": [
+        {
+          "value": "5.000 m²",
+          "label": "de centro de distribuição",
+          "ref": "Julho de 2022",
+          "status": "PENDENTE DE VALIDAÇÃO"
+        },
+        {
+          "value": "20",
+          "label": "caminhões de frota própria",
+          "ref": "Julho de 2022",
+          "status": "PENDENTE DE VALIDAÇÃO"
+        }
+      ],
+      "links": [],
+      "contacts": [],
+      "notes": [
+        {
+          "type": "documentado",
+          "text": "História e estrutura: Apresentação VCD — Julho 2022; texto de Victor (novembro de 2026)."
+        },
+        {
+          "type": "pendente",
+          "text": "Os números de estrutura são de 2022. Atualizar ou retirar antes da publicação."
+        },
+        {
+          "type": "pendente",
+          "text": "Victor cita “distribuidor exclusivo” e “líder na região” para Panasonic; afirmações comerciais não usadas até confirmação."
+        },
+        {
+          "type": "pendente",
+          "text": "Não há site oficial publicado (proposta de site B2B em jan/2026). Razão social e CNPJ a confirmar."
+        }
+      ],
+      "audience": "Varejistas do Amazonas, de pequenos comércios a grandes redes, e marcas fornecedoras"
+    },
+    {
+      "id": "zona-azul",
+      "name": "Zona Azul Manaus",
+      "level": "Participação",
+      "entity": "Sociedade de Ralph e Lívio Assayag com sócios externos",
+      "segments": [],
+      "segmentLabel": "Mobilidade urbana · participação",
+      "summary": "Concessão do estacionamento público rotativo de Manaus, mantida por uma sociedade de Ralph e Lívio Assayag com outros dois sócios.",
+      "since": "A confirmar",
+      "image": "[Sinalização do estacionamento Zona Azul em Manaus]",
+      "presentation": [
+        "Ralph e Lívio Assayag, com dois sócios externos, criaram a Transexcel, empresa de transporte de valores vendida à Prosegur em 2020. A mesma sociedade mantém a concessão do estacionamento público Zona Azul Manaus."
+      ],
+      "history": [
+        {
+          "year": "2020",
+          "text": "Venda da Transexcel à Prosegur."
+        }
+      ],
+      "activities": [
+        "Concessão de estacionamento público rotativo"
+      ],
+      "products": [],
+      "structure": [],
+      "geography": "Manaus, Amazonas",
+      "units": [],
+      "gallery": [],
+      "indicators": [],
+      "links": [],
+      "contacts": [],
+      "participation": true,
+      "notes": [
+        {
+          "type": "decisao",
+          "text": "A Zona Azul tem sócios fora da família. Deve aparecer no site do grupo? Como participação, como nota histórica ou não aparecer?"
+        },
+        {
+          "type": "pendente",
+          "text": "Grafias dos sócios externos não conferidas em documento; por isso não são citadas."
+        }
+      ],
+      "audience": "Motoristas em Manaus"
+    }
+  ]
+}

@@ -1,0 +1,365 @@
+{
+  "meta": {
+    "version": "Wireframe V1.1",
+    "date": "02/12/2026",
+    "domain": "grupoassayag.com.br",
+    "stakeholder": "Victor Assayag"
+  },
+  "hero": {
+    "eyebrow": "Grupo Assayag · Manaus, Amazonas",
+    "headline": "Empresas de uma mesma família, construídas no comércio de Manaus desde 1946.",
+    "intro": "O Grupo Assayag reúne empresas da família Assayag que compartilham sócios. Juntas, atuam em combustíveis, varejo alimentar, indústria, distribuição e patrimônio imobiliário, todas com base em Manaus.",
+    "facts": [
+      {
+        "value": "1946",
+        "label": "origem da empresa mais antiga"
+      },
+      {
+        "value": "5",
+        "label": "áreas de atuação"
+      },
+      {
+        "value": "Manaus",
+        "label": "sede de todas as empresas"
+      }
+    ],
+    "image": "[Fotografia institucional — composição de operações atuais do grupo: posto, supermercado, fábrica e distribuição]"
+  },
+  "group": {
+    "title": "O Grupo",
+    "lead": "Um conjunto de empresas com sócios em comum, nascido do comércio e diversificado ao longo de oito décadas.",
+    "paragraphs": [
+      "O Grupo Assayag não é uma empresa única. É o nome que reúne as empresas da família Assayag — algumas criadas por ela, outras adquiridas — que compartilham sócios e uma mesma origem no comércio de Manaus.",
+      "A empresa mais antiga do conjunto, a Casas do Óleo, está registrada na Junta Comercial do Amazonas desde 1946. Ambrósio Cohen Assayag entrou na sociedade em 1962, ao lado do primo Mário Meyer Assayag, e a casa de estivas do Centro se tornou uma das redes de supermercados mais lembradas da cidade.",
+      "A partir dessa base, a família diversificou: assumiu o Café Manaus, criou a rede Postos 3000, estruturou a Via Certa Distribuidora, iniciou a operação fluvial da Petromar 4000 e voltou à indústria com os produtos de limpeza Topázio.",
+      "Cada empresa tem sua marca, sua equipe e seus clientes. O que as une é a família, a gestão compartilhada entre os sócios e a relação com Manaus e o Amazonas, onde todas nasceram e operam."
+    ],
+    "highlights": [
+      {
+        "title": "Origem no comércio",
+        "text": "Da casa de estivas de 1946 ao supermercado de 1968, o grupo nasceu do varejo do Centro de Manaus."
+      },
+      {
+        "title": "Gestão familiar",
+        "text": "Ralph e Lívio Assayag, filhos de Ambrósio, e os netos Victor, Mendel e Uriel conduzem as empresas atuais."
+      },
+      {
+        "title": "Raiz amazonense",
+        "text": "Todas as empresas do grupo nasceram e operam em Manaus, com atuação que chega aos rios e ao interior do Amazonas."
+      }
+    ],
+    "image": "[Fotografia da família Assayag — gerações reunidas, a produzir com autorização]",
+    "more": {
+      "title": "Conheça mais sobre o grupo",
+      "sections": [
+        {
+          "subtitle": "Um grupo de empresas, não uma holding",
+          "text": "O Grupo Assayag não tem CNPJ próprio. O nome identifica um conjunto de empresas com sócios em comum, cada uma com sua razão social, sua operação e sua marca. Nas fontes consultadas, o nome aparece em materiais institucionais a partir de 2022."
+        },
+        {
+          "subtitle": "Como a atuação evoluiu",
+          "text": "Até os anos 1970, a família atuava no varejo, com a Casas do Óleo. Com a compra do Café Manaus, entrou na indústria; nos anos 1990, nos combustíveis, com os Postos 3000; nos anos 2000, na distribuição de produtos de terceiros. Na última década, o grupo reabriu supermercados, iniciou o abastecimento fluvial e voltou à indústria com a Topázio."
+        },
+        {
+          "subtitle": "Como as empresas se organizam",
+          "text": "A gestão se divide em duas frentes. Ralph e Victor Assayag atuam na Casas do Óleo — supermercados, imobiliária e Matcon —, nos Postos 3000 e na Petromar 4000. Lívio, Mendel e Uriel Assayag atuam na Via Certa Indústria, com a marca Topázio, e na Via Certa Distribuidora. Um escritório administrativo único, reunindo as equipes das empresas, está em projeto."
+        },
+        {
+          "subtitle": "Territórios",
+          "text": "Manaus concentra a sede, as unidades e as fábricas do grupo. A Petromar 4000 atua nos rios da região de Manaus, e a Via Certa Distribuidora atende a capital e o interior do Amazonas."
+        }
+      ]
+    }
+  },
+  "segments": [
+    {
+      "id": "combustiveis",
+      "name": "Combustíveis",
+      "description": "Venda de combustíveis no varejo, atendimento a empresas e frotas e abastecimento de embarcações nos rios da região de Manaus.",
+      "context": "O segmento começou nos anos 1990, quando Ralph Assayag criou a rede Postos 3000. A experiência com entregas de diesel a empresas conveniadas deu origem à Petromar 4000, especializada no modal fluvial.",
+      "activities": [
+        "Postos de combustível com bandeira Shell",
+        "Gestão de frotas e convênios B2B",
+        "Abastecimento fluvial de embarcações"
+      ],
+      "companies": [
+        "postos-3000",
+        "petromar-4000"
+      ]
+    },
+    {
+      "id": "varejo",
+      "name": "Varejo alimentar",
+      "description": "Supermercados de bairro em Manaus, herdeiros da rede que a cidade conheceu como Casas do Óleo e C.O.",
+      "context": "É a atividade mais antiga do grupo. Depois de chegar a 17 lojas nos anos 1990, a rede voltou a crescer a partir de 2016 e hoje tem cinco unidades.",
+      "activities": [
+        "Supermercados",
+        "Compras por aplicativo de entrega",
+        "Programa de relacionamento"
+      ],
+      "companies": [
+        "co-supermercados"
+      ]
+    },
+    {
+      "id": "industria",
+      "name": "Indústria",
+      "description": "Fabricação, em Manaus, de produtos de limpeza para uso doméstico.",
+      "context": "O grupo teve sua primeira indústria com o Café Manaus. Depois da venda das marcas de café, em 2018, a mesma empresa passou a produzir saneantes no antigo prédio do café, sob a marca Topázio.",
+      "activities": [
+        "Amaciante, desinfetante, detergente e lava-roupas líquido",
+        "Produção local no Amazonas"
+      ],
+      "companies": [
+        "topazio"
+      ]
+    },
+    {
+      "id": "distribuicao",
+      "name": "Distribuição",
+      "description": "Distribuição de produtos próprios e de marcas parceiras para o varejo da capital e do interior do Amazonas.",
+      "context": "A distribuição começou em 2001, ainda na indústria de café, e seguiu como Via Certa Distribuidora a partir de 2018. Hoje leva ao mercado a Topázio e marcas como Panasonic, Dux, Semalo e Fizz Pro.",
+      "activities": [
+        "Venda e entrega ao varejo",
+        "Exposição de produtos nos pontos de venda"
+      ],
+      "companies": [
+        "via-certa",
+        "topazio"
+      ]
+    },
+    {
+      "id": "imobiliario",
+      "name": "Imobiliário e construção",
+      "description": "Gestão do patrimônio imobiliário formado pela Casas do Óleo e atuação em materiais de construção.",
+      "context": "A Casas do Óleo é a empresa de maior patrimônio do grupo. Suas frentes CO Imobiliária e CO Matcon estão em levantamento para o website.",
+      "activities": [
+        "Locação de imóveis próprios",
+        "Materiais de construção"
+      ],
+      "companies": [
+        "co-imobiliaria",
+        "co-matcon"
+      ]
+    }
+  ],
+  "indicators": [
+    {
+      "value": "7 + 1",
+      "label": "Postos Shell",
+      "context": "Sete em operação e um em construção, com abertura prevista para o 1º trimestre de 2027.",
+      "ref": "Dezembro de 2026",
+      "status": "DOCUMENTADO",
+      "visibility": "public"
+    },
+    {
+      "value": "5",
+      "label": "Supermercados CO",
+      "context": "Raiz, Compensa, Nova Cidade, Vieiralves e Redenção.",
+      "ref": "Novembro de 2026",
+      "status": "DOCUMENTADO",
+      "visibility": "public"
+    },
+    {
+      "value": "+1.200",
+      "label": "Pontos de venda da Topázio",
+      "context": "Alcance da marca de produtos de limpeza no varejo.",
+      "ref": "Texto de Victor, novembro de 2026",
+      "status": "PENDENTE DE VALIDAÇÃO",
+      "visibility": "validation"
+    },
+    {
+      "value": "+R$ 200 mi",
+      "label": "Faturamento anual do conjunto",
+      "context": "Número citado por Victor no kickoff como “big number” desejado para o site.",
+      "ref": "Reunião de 11/11/2026 (oral)",
+      "status": "PENDENTE DE VALIDAÇÃO",
+      "visibility": "validation"
+    },
+    {
+      "value": "—",
+      "label": "Colaboradores",
+      "context": "Número total de colaboradores do grupo não informado.",
+      "ref": "—",
+      "status": "NÃO DISPONÍVEL",
+      "visibility": "validation"
+    }
+  ],
+  "presence": {
+    "title": "Presença e áreas de atuação",
+    "lead": "Todas as empresas nasceram e operam em Manaus. A Petromar 4000 atua nos rios da região, e a Via Certa Distribuidora leva produtos ao interior do Amazonas.",
+    "territories": [
+      {
+        "name": "Manaus",
+        "text": "Sede de todas as empresas, supermercados, postos, fábrica e centro de distribuição."
+      },
+      {
+        "name": "Rios da região de Manaus",
+        "text": "Abastecimento de embarcações, marinas e pontões pela Petromar 4000."
+      },
+      {
+        "name": "Interior do Amazonas",
+        "text": "Atendimento ao varejo pela Via Certa Distribuidora."
+      }
+    ],
+    "map": "[Mapa institucional de Manaus com as unidades do grupo — a desenvolver com os endereços validados]"
+  },
+  "contact": {
+    "title": "Contato",
+    "lead": "Para assuntos institucionais, fale com o Grupo Assayag. Para pedidos, compras e atendimento comercial, escolha a empresa e use o canal dela.",
+    "institutional": [
+      {
+        "label": "E-mail institucional",
+        "value": "[E-mail institucional a definir]",
+        "status": "PENDENTE DE VALIDAÇÃO"
+      },
+      {
+        "label": "Telefone",
+        "value": "[Telefone institucional a definir]",
+        "status": "NÃO DISPONÍVEL"
+      },
+      {
+        "label": "Endereço",
+        "value": "[Endereço institucional a definir — escritório administrativo unificado em projeto]",
+        "status": "PENDENTE DE VALIDAÇÃO"
+      },
+      {
+        "label": "LinkedIn",
+        "value": "[Perfil institucional a definir]",
+        "status": "NÃO DISPONÍVEL"
+      }
+    ],
+    "audiences": [
+      "Bancos e instituições financeiras",
+      "Fornecedores e indústrias parceiras",
+      "Imprensa",
+      "Parceiros e investidores"
+    ]
+  },
+  "footer": {
+    "about": "Empresas da família Assayag em Manaus, Amazonas, desde 1946.",
+    "rights": "© 2026 Grupo Assayag. Todos os direitos reservados."
+  },
+  "sectionNotes": {
+    "header": {
+      "goal": "Navegação por âncoras entre as seções da one page.",
+      "origin": "Estrutura definida no briefing do wireframe V1.",
+      "pending": [
+        "Marca do grupo em evolução: o placeholder será substituído pela nova assinatura."
+      ]
+    },
+    "hero": {
+      "goal": "Responder em segundos quem é o grupo e em quais negócios atua, levando direto às empresas.",
+      "origin": "Livro V4 (cap. 7) e kickoff de 11/11/2026.",
+      "pending": [
+        "Headline provisória (SUGESTÃO EDITORIAL). Não é slogan.",
+        "Texto aprofundado do grupo mantido na janela “Conheça mais sobre o grupo”.",
+        "Definir a fotografia institucional de abertura."
+      ]
+    },
+    "companies": {
+      "goal": "Protagonista do site: o que cada empresa faz, para quem, e como falar com ela.",
+      "origin": "TXT de contexto por empresa (03/11/2026); livro V4; kickoff; sites oficiais consultados em 02/12/2026.",
+      "pending": [
+        "Lista final de empresas e hierarquia (empresa, marca, frente).",
+        "Campo “Atende” é SUGESTÃO EDITORIAL a partir das fontes; CO Imobiliária e CO Matcon sem dados.",
+        "Canais oficiais só para Postos 3000 e Petromar 4000 (verificados); CO Supermercados a confirmar.",
+        "Zona Azul: incluir ou não?"
+      ]
+    },
+    "presence": {
+      "goal": "Complementar as empresas com território, números verificáveis e a organização por área.",
+      "origin": "Livro V4; sites oficiais; texto de Victor; kickoff.",
+      "pending": [
+        "Faturamento e pontos de venda da Topázio só aparecem neste modo até validação.",
+        "Número de colaboradores não disponível.",
+        "O esquema por área é SUGESTÃO EDITORIAL e não é organograma.",
+        "Mapa depende de endereços validados."
+      ]
+    },
+    "history": {
+      "goal": "Síntese da trajetória; o aprofundamento fica no livro.",
+      "origin": "Livro “Família Assayag — Memórias de uma trajetória”, V4 (28/11/2026).",
+      "pending": [
+        "O PDF disponível é a V4, ainda em revisão pela família. Substituir pela versão aprovada antes de publicar.",
+        "Confirmar se o PDF público será o livro integral ou uma edição para o site.",
+        "Imagem do bloco depende de autorização de uso."
+      ]
+    },
+    "contact": {
+      "goal": "Separar o contato institucional do grupo dos canais comerciais das empresas.",
+      "origin": "Kickoff: Victor usa e-mail @grupoassayag.com.br.",
+      "pending": [
+        "Definir e-mail institucional genérico (ex.: contato@) — e-mails pessoais não foram publicados.",
+        "Definir endereço institucional e telefone.",
+        "Formulário sem envio nesta fase."
+      ]
+    },
+    "footer": {
+      "goal": "Fechamento institucional com navegação e canais.",
+      "origin": "Briefing do wireframe V1.",
+      "pending": [
+        "Política de privacidade pendente.",
+        "Razão social e CNPJ não aplicáveis: o grupo não tem CNPJ próprio."
+      ]
+    }
+  },
+  "questions": [
+    {
+      "section": "Geral",
+      "text": "O livro V4 será aprovado pela família? O site pode usar o mesmo conteúdo histórico?"
+    },
+    {
+      "section": "Geral",
+      "text": "Quais empresas e marcas devem aparecer no site nesta primeira versão?"
+    },
+    {
+      "section": "Hero",
+      "text": "Qual data o grupo quer comunicar como marco: 1946 (registro da empresa), 1962 (entrada de Ambrósio) ou “Desde 1964” (assinatura do CO)?"
+    },
+    {
+      "section": "Empresas",
+      "text": "CO Imobiliária: atende o público ou administra apenas imóveis próprios? Tem canais próprios?"
+    },
+    {
+      "section": "Empresas",
+      "text": "CO Matcon: qual a grafia correta, o que faz hoje e se é o Home Center C.O de 2022?"
+    },
+    {
+      "section": "Empresas",
+      "text": "Zona Azul Manaus deve aparecer no site do grupo?"
+    },
+    {
+      "section": "Empresas",
+      "text": "Topázio e Via Certa têm site ou perfis oficiais para vincular?"
+    },
+    {
+      "section": "Empresas",
+      "text": "Postos 3000: o ano oficial de fundação é 1993?"
+    },
+    {
+      "section": "Presença",
+      "text": "Podemos publicar o faturamento anual (+R$ 200 mi) e os +1.200 pontos de venda da Topázio? Com qual data de referência?"
+    },
+    {
+      "section": "Presença",
+      "text": "Qual é o número total de colaboradores do grupo?"
+    },
+    {
+      "section": "Contato",
+      "text": "Qual e-mail, telefone e endereço institucionais devem ser publicados?"
+    },
+    {
+      "section": "Rodapé",
+      "text": "Quem será responsável pela política de privacidade e pelos termos do site?"
+    },
+    {
+      "section": "História",
+      "text": "Qual versão do livro vai para download no site: a V4 atual ou a versão aprovada pela família? Integral ou edição web?"
+    },
+    {
+      "section": "História",
+      "text": "Qual imagem representa a história no site, e com qual crédito?"
+    }
+  ]
+}

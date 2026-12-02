@@ -1,0 +1,4 @@
+# Internal working notes: keep out of git and the server
+*.md
+build-data.py
+LEIA-ME.txt

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="mode-validation">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grupo Assayag — Wireframe V1.1</title>
+  <meta name="description" content="Grupo Assayag: empresas da família Assayag em Manaus, Amazonas, desde 1946. Protótipo de validação de conteúdo (wireframe V1).">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="mode-validation">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- ============ BARRA DO PROTÓTIPO (não faz parte do site final) ============ -->
+  <div class="proto-bar" id="proto-bar" role="region" aria-label="Controle do protótipo">
+    <div class="proto-bar__inner">
+      <p class="proto-bar__title"><strong>WIREFRAME V1.1</strong> <span>Validação de arquitetura e conteúdo</span></p>
+      <div class="proto-bar__controls">
+        <div class="seg" role="group" aria-label="Modo de visualização">
+          <button type="button" class="seg__btn" data-mode="visitor" aria-pressed="false">Visão do visitante</button>
+          <button type="button" class="seg__btn" data-mode="validation" aria-pressed="true">Visão de validação</button>
+        </div>
+        <button type="button" class="proto-bar__pend" id="open-pendencias" aria-haspopup="dialog">
+          Pendências <span class="count" id="pend-count">0</span>
+        </button>
+        <button type="button" class="proto-bar__legend" id="open-legenda" aria-haspopup="dialog">Legenda</button>
+      </div>
+    </div>
+  </div>
+  <button type="button" class="proto-pill" id="proto-pill" aria-label="Voltar à visão de validação">V1 · Validação</button>
+
+  <!-- ============ S00 HEADER ============ -->
+  <header class="site-header" id="topo">
+    <div class="container site-header__inner">
+      <a href="#inicio" class="brand" aria-label="Grupo Assayag — início">
+        <span class="brand__mark" aria-hidden="true">GA</span>
+        <span class="brand__name">Grupo Assayag</span>
+        <span class="brand__ph">[Marca do grupo]</span>
+      </a>
+      <nav class="nav" aria-label="Navegação principal">
+        <ul class="nav__list" id="nav-list">
+          <li><a href="#inicio">O Grupo</a></li>
+          <li><a href="#nossas-empresas">Nossas Empresas</a></li>
+          <li><a href="#areas-de-atuacao">Áreas de Atuação</a></li>
+          <li><a href="#nossa-historia">Nossa História</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="mobile-menu">
+        <span class="nav-toggle__bars" aria-hidden="true"></span><span class="nav-toggle__label">Menu</span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <ul>
+        <li><a href="#inicio">O Grupo</a></li>
+        <li><a href="#nossas-empresas">Nossas Empresas</a></li>
+        <li><a href="#areas-de-atuacao">Áreas de Atuação</a></li>
+        <li><a href="#nossa-historia">Nossa História</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- ============ S01 ABERTURA: quem é o grupo e em quais negócios atua ============ -->
+    <section class="hero" id="inicio" data-section="hero" aria-labelledby="hero-title">
+      <div class="container" id="hero-root"></div>
+    </section>
+
+    <!-- ============ S02 EMPRESAS DO GRUPO ============ -->
+    <section class="section" id="nossas-empresas" data-section="companies" aria-labelledby="companies-title">
+      <div class="container" id="companies-root"></div>
+    </section>
+
+    <!-- ============ S03 PRESENÇA E ÁREAS DE ATUAÇÃO ============ -->
+    <section class="section section--alt" id="areas-de-atuacao" data-section="presence" aria-labelledby="presence-title">
+      <div class="container" id="presence-root"></div>
+    </section>
+
+    <!-- ============ S04 HISTÓRIA RESUMIDA + LIVRO ============ -->
+    <section class="section" id="nossa-historia" data-section="history" aria-labelledby="history-title">
+      <div class="container" id="history-root"></div>
+    </section>
+
+    <!-- ============ S05 CONTATO ============ -->
+    <section class="section section--alt" id="contato" data-section="contact" aria-labelledby="contact-title">
+      <div class="container" id="contact-root"></div>
+    </section>
+  </main>
+
+  <!-- ============ S09 FOOTER ============ -->
+  <footer class="site-footer" data-section="footer">
+    <div class="container" id="footer-root"></div>
+  </footer>
+
+  <a href="#topo" class="to-top" id="to-top" aria-label="Voltar ao topo">↑ Topo</a>
+
+  <!-- Camada de modais / drawers / lightbox -->
+  <div class="overlay" id="overlay" hidden></div>
+  <div id="dialog-host"></div>
+  <div class="sr-only" aria-live="polite" id="live"></div>
+
+  <noscript><p class="noscript">Este protótipo precisa de JavaScript para montar o conteúdo a partir de data/content.js.</p></noscript>
+
+  <script src="data/content.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
