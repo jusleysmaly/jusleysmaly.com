@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Living Brand Hub™ — Marcas</title>
+<meta name="description" content="Índice das marcas no Living Brand Hub™.">
+<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/regular/style.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="lbh-neutral">
+
+<header class="site-header" id="siteHeader">
+  <div class="wrap">
+    <a href="./" class="brandmark lbh-wordmark">Living Brand Hub™</a>
+    <nav class="nav-main">
+      
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false" hidden>
+        <i class="ph ph-list" aria-hidden="true"></i>
+      </button>
+    </nav>
+  </div>
+</header>
+<div class="mobile-overlay" id="mobileOverlay" hidden><button id="navClose" hidden></button></div>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-copy reveal">
+      <span class="brand-line mono">Marcas</span>
+      <h1>Living Brand Hub™</h1>
+      <p class="statement">Consulte a estratégia, a identidade visual e os materiais oficiais das marcas do Grupo Assayag.</p>
+    </div>
+  </section>
+
+  <section class="section section--compact section--tint" id="marcas">
+    <div class="wrap">
+      <div class="brand-grid">
+
+        <a class="brand-card reveal" href="marcas/grupo-assayag/">
+          <img class="lbh-logo brand-card-img" src="assets/logos/grupo-assayag-logo-positiva-horizontal.webp" width="1066" height="1001" alt="Assinatura horizontal do Grupo Assayag" loading="lazy">
+          <span class="eyebrow">Institucional</span>
+          <h2>Grupo Assayag</h2>
+          <p class="brand-card-text">Marca institucional que reúne as empresas da família Assayag.</p>
+          <div class="brand-card-foot">
+            <span class="status-pill status-approved">Disponível</span>
+            <span class="btn-ghost mono">Abrir marca <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+          </div>
+        </a>
+
+        <div class="brand-card is-soon reveal" aria-disabled="true">
+          <img class="lbh-img brand-card-img" src="https://placehold.co/1065x1000" width="1065" height="1000" alt="Postos 3000 — imagem provisória" loading="lazy">
+          <span class="eyebrow">Marca</span>
+          <h2>Postos 3000</h2>
+          <p class="brand-card-text">Rede de postos de combustíveis.</p>
+          <div class="brand-card-foot">
+            <span class="status-pill status-soon">Em preparação</span>
+          </div>
+        </div>
+
+        <div class="brand-card is-soon reveal" aria-disabled="true">
+          <img class="lbh-img brand-card-img" src="https://placehold.co/1065x1000" width="1065" height="1000" alt="Petromar 4000 — imagem provisória" loading="lazy">
+          <span class="eyebrow">Marca</span>
+          <h2>Petromar 4000</h2>
+          <p class="brand-card-text">Distribuição de combustíveis.</p>
+          <div class="brand-card-foot">
+            <span class="status-pill status-soon">Em preparação</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <span class="lbh-wordmark">Living Brand Hub™</span>
+      <div class="footer-meta"><span>Grupo Assayag</span></div>
+    </div>
+  </footer>
+
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="script.js"></script>
+</body>
+</html>
