@@ -1,0 +1,155 @@
+/* ==========================================================================
+   AEGIS — Design tokens
+   Fonte da identidade: tela original sobrevivente (aegis-user-interface.png)
+   - Periwinkle do cabeçalho (#7A8CCB) → aprofundado para #6370BD (contraste 4.6:1 com texto branco)
+   - Índigo de ação (#626CC3) mantido como --brand-500
+   - Tipografia: Space Grotesk (identificada na tela original) + IBM Plex Mono para identificadores
+   ========================================================================== */
+
+@font-face {
+  font-family: "Space Grotesk";
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url("../fonts/space-grotesk-latin-wght-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Space Grotesk";
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url("../fonts/space-grotesk-latin-ext-wght-normal.woff2") format("woff2");
+  unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "IBM Plex Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/ibm-plex-mono-latin-400-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "IBM Plex Mono";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../fonts/ibm-plex-mono-latin-500-normal.woff2") format("woff2");
+}
+
+:root {
+  /* ---- Tipografia ---- */
+  --font-sans: "Space Grotesk", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+
+  --fs-caption: 0.75rem;   /* 12 */
+  --fs-small:   0.8125rem; /* 13 — células de tabela */
+  --fs-body:    0.875rem;  /* 14 */
+  --fs-base:    1rem;      /* 16 */
+  --fs-h3:      1.125rem;  /* 18 */
+  --fs-h2:      1.375rem;  /* 22 */
+  --fs-h1:      1.75rem;   /* 28 */
+
+  --lh-tight: 1.25;
+  --lh-snug:  1.4;
+  --lh-body:  1.55;
+
+  /* ---- Marca (periwinkle / índigo) ---- */
+  --brand-25:  #F8F9FD;
+  --brand-50:  #F1F3FB;
+  --brand-100: #E4E7F7;
+  --brand-200: #CBD1EF;
+  --brand-300: #A8B0E3;
+  --brand-400: #838FD4;
+  --brand-500: #626CC3;   /* ação primária — da tela original */
+  --brand-600: #4F59AE;   /* hover / texto de marca (6.2:1 sobre branco) */
+  --brand-700: #3F488F;
+  --brand-800: #2F366E;
+  --brand-900: #222850;
+  --aegis-navy: #011E38;  /* fundo do manual de identidade (capa) — superfície escura da marca */
+  --header-bg: #6370BD;   /* cabeçalho: periwinkle original aprofundado p/ AA */
+
+  /* ---- Neutros (leve tom frio para harmonizar com o índigo) ---- */
+  --ink-950: #11131F;
+  --ink-900: #171A2B;
+  --ink-800: #2A2E42;
+  --ink-700: #464B63;
+  --ink-600: #646A82;     /* texto secundário (5.3:1 sobre branco) */
+  --ink-500: #868BA0;
+  --ink-400: #A9ADBE;
+  --ink-300: #CDD0DB;
+  --ink-200: #E3E5EC;
+  --ink-100: #EEF0F4;
+  --ink-50:  #F5F6F9;     /* fundo de página */
+  --white:   #FFFFFF;
+
+  /* ---- Semânticas (status & risco) ---- */
+  --success-700: #17703F;
+  --success-600: #1B8A4E;
+  --success-100: #D6EFE1;
+  --success-50:  #EAF6EF;
+
+  --warning-700: #8F4B00;
+  --warning-600: #C26A00;
+  --warning-100: #FBE3BF;
+  --warning-50:  #FEF3E2;
+
+  --danger-700:  #A32117;
+  --danger-600:  #C9372C;
+  --danger-100:  #F8D2CE;
+  --danger-50:   #FDEEEC;
+
+  --info-700:    #0B6178;
+  --info-600:    #0E7490;
+  --info-100:    #C9E8F0;
+  --info-50:     #E6F4F8;
+
+  --signal:      #E8590C;  /* ponto de notificação (da tela original) */
+
+  /* ---- Categorias (função da regra — não são status) ---- */
+  --cat-originacao: #626CC3;
+  --cat-consulta:   #0E7490;
+  --cat-majoracao:  #8E4FA8;
+
+  /* ---- Anotações de portfólio ---- */
+  --note: #B02FD6;         /* roxo dos marcadores da tela original */
+
+  /* ---- Espaçamento (base 4px) ---- */
+  --s-1: 4px;  --s-2: 8px;  --s-3: 12px; --s-4: 16px; --s-5: 20px;
+  --s-6: 24px; --s-8: 32px; --s-10: 40px; --s-12: 48px; --s-16: 64px;
+
+  /* ---- Forma ---- */
+  --r-xs: 3px;
+  --r-sm: 4px;
+  --r-md: 6px;
+  --r-lg: 10px;
+  --r-pill: 999px;
+
+  /* ---- Linhas & elevação (elevação só em camadas flutuantes) ---- */
+  --line:        var(--ink-200);
+  --line-strong: var(--ink-300);
+  --line-soft:   var(--ink-100);
+  --shadow-pop:  0 12px 32px rgba(23, 26, 43, .14), 0 0 0 1px rgba(23, 26, 43, .06);
+  --shadow-drawer: 0 0 48px rgba(23, 26, 43, .24);
+
+  /* ---- Layout ---- */
+  --topbar-h: 56px;
+  --content-max: 1280px;
+  --gutter: 32px;
+
+  /* ---- Movimento ---- */
+  --ease: cubic-bezier(.2, .0, .0, 1);
+  --t-fast: 120ms;
+  --t-base: 200ms;
+
+  /* ---- Papéis semânticos de superfície ---- */
+  --bg-page:    var(--ink-50);
+  --bg-surface: var(--white);
+  --text:       var(--ink-900);
+  --text-muted: var(--ink-600);
+  --text-faint: var(--ink-500);
+  --focus-ring: 0 0 0 2px var(--white), 0 0 0 4px var(--brand-500);
+}
+
+@media (max-width: 1023px) { :root { --gutter: 24px; } }
+@media (max-width: 719px)  { :root { --gutter: 16px; } }

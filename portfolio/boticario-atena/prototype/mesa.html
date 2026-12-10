@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mesa de Decisões · AEGIS</title>
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/regras.css">
+  <link rel="stylesheet" href="assets/css/mesa.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+
+  <header class="topbar">
+    <button class="topbar__menu" type="button" data-menu aria-controls="nav-drawer" aria-expanded="false">
+      <i data-icon="menu" data-cls="i-sm"></i><span>Menu</span>
+    </button>
+    <a class="brand" href="regras.html" aria-label="AEGIS — início"><img src="assets/img/aegis-logo-white.png" srcset="assets/img/aegis-logo-white.png 1x, assets/img/aegis-logo-white@3x.png 3x" alt="AEGIS" width="105" height="33"></a>
+    <div class="topbar__spacer"></div>
+    <span class="topbar__user">Olá, Helena Prado</span>
+    <span class="topbar__sep" aria-hidden="true"></span>
+    <button class="icon-btn" type="button" aria-label="Notificações (1 nova)"><i data-icon="bell"></i><span class="dot"></span></button>
+    <button class="icon-btn" type="button" aria-label="Minha conta"><i data-icon="user-circle" data-cls="i-lg"></i></button>
+  </header>
+
+  <main id="conteudo" class="page page--mesa">
+    <nav class="crumbs" aria-label="Você está em">
+      <a href="regras.html" id="crumb-home" aria-label="Início"><i data-icon="home" data-cls="i-sm"></i></a>
+      <i data-icon="chevron-right" data-cls="i-sm"></i>
+      <span aria-current="page">Mesa de Decisões</span>
+    </nav>
+
+    <div class="mesa-head">
+      <div class="mesa-head__icon"><i data-icon="gavel"></i></div>
+      <div>
+        <h1 class="t-h2">Mesa de Decisões</h1>
+        <p>Analise e decida os pedidos encaminhados para decisão manual.</p>
+      </div>
+    </div>
+
+    <div class="tabs mesa-tabs" role="tablist" aria-label="Abas da Mesa" id="tabs"></div>
+
+    <!-- Dashboard: fila e histórico -->
+    <section id="view-dash" aria-labelledby="tab-dash">
+      <div class="mesa-grid">
+        <nav class="subnav" id="subnav" aria-label="Políticas e histórico"></nav>
+        <div class="stack">
+          <section class="card card--pad filters filters--mesa" id="filtros-mesa" aria-label="Filtros" data-mode="fila">
+            <div class="filters__grid">
+              <label class="field" id="field-q">
+                <span class="field__label">CPF ou Nº Pedido</span>
+                <input class="field__input" id="f-q" type="text" placeholder="Digite o CPF ou Nº Pedido" autocomplete="off" inputmode="search">
+                <button class="field__clear" id="q-clear" type="button" aria-label="Limpar busca"><i data-icon="x" data-cls="i-sm"></i></button>
+                <span class="info-tip" tabindex="0" role="note" aria-label="Aceita CPF completo, com ou sem pontuação, ou o número do pedido."><i data-icon="info" data-cls="i-sm"></i><span class="tip">Aceita CPF completo (com ou sem pontuação), parte do CPF ou o número do pedido.</span></span>
+              </label>
+              <div id="dd-risco"><button class="field field--select" type="button" aria-haspopup="listbox" aria-expanded="false"><span class="field__label">Risco</span><span class="field__value">Selecione o risco</span><i class="field__chev" data-icon="chevron-down" data-cls="i-sm"></i></button></div>
+              <div id="dd-status" hidden><button class="field field--select" type="button" aria-haspopup="listbox" aria-expanded="false"><span class="field__label">Status</span><span class="field__value">Selecione o status</span><i class="field__chev" data-icon="chevron-down" data-cls="i-sm"></i></button></div>
+              <button class="btn btn--primary btn--icon filters__submit" id="btn-buscar" type="button" aria-label="Buscar pedidos"><i data-icon="search"></i></button>
+            </div>
+          </section>
+
+          <section class="card table-wrap" id="tbl-card" aria-label="Pedidos">
+            <div class="table-bar">
+              <div class="table-bar__left">
+                <h2 class="t-h3" id="tbl-title"></h2>
+                <span class="result-count" id="result-count" aria-live="polite"></span>
+                <div id="chips" class="table-bar__chips"></div>
+              </div>
+              <div class="table-bar__right">
+                <div class="seg" role="group" aria-label="Densidade da tabela">
+                  <button type="button" data-density="comfortable" aria-pressed="true" aria-label="Confortável" title="Confortável"><i data-icon="rows" data-cls="i-sm"></i></button>
+                  <button type="button" data-density="compact" aria-pressed="false" aria-label="Compacta" title="Compacta"><i data-icon="rows-compact" data-cls="i-sm"></i></button>
+                </div>
+              </div>
+            </div>
+            <div class="table-scroll">
+              <table class="data mesa-table" id="tabela" data-density="comfortable">
+                <caption class="sr-only" id="tbl-caption">Pedidos</caption>
+                <thead id="thead"></thead>
+                <tbody id="rows"></tbody>
+              </table>
+            </div>
+            <div class="empty" id="empty" hidden></div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- Caso aberto -->
+    <section id="view-case" hidden></section>
+  </main>
+
+  <script src="assets/js/mesa-data.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script>AEGIS.initNav('mesa');</script>
+  <script src="assets/js/mesa.js"></script>
+</body>
+</html>

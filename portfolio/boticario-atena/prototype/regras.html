@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Regras · AEGIS</title>
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/regras.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+
+  <header class="topbar">
+    <button class="topbar__menu" type="button" data-menu aria-controls="nav-drawer" aria-expanded="false">
+      <i data-icon="menu" data-cls="i-sm"></i><span>Menu</span>
+    </button>
+    <a class="brand" href="regras.html" aria-label="AEGIS — início"><img src="assets/img/aegis-logo-white.png" srcset="assets/img/aegis-logo-white.png 1x, assets/img/aegis-logo-white@3x.png 3x" alt="AEGIS" width="105" height="33"></a>
+    <div class="topbar__spacer"></div>
+    <span class="topbar__user">Olá, Helena Prado</span>
+    <span class="topbar__sep" aria-hidden="true"></span>
+    <button class="icon-btn" type="button" aria-label="Notificações (1 nova)"><i data-icon="bell"></i><span class="dot"></span></button>
+    <button class="icon-btn" type="button" aria-label="Minha conta"><i data-icon="user-circle" data-cls="i-lg"></i></button>
+  </header>
+
+  <main id="conteudo" class="page">
+    <nav class="crumbs" aria-label="Você está em">
+      <a href="#" id="crumb-home" aria-label="Início"><i data-icon="home" data-cls="i-sm"></i></a>
+      <i data-icon="chevron-right" data-cls="i-sm"></i>
+      <span aria-current="page">Regras</span>
+    </nav>
+
+    <div class="page-head">
+      <div>
+        <h1 class="t-h1">Regras</h1>
+        <p>Consulte as regras executadas pelo motor de decisão por nome, unidade de negócio e função.</p>
+      </div>
+    </div>
+
+    <!-- Filtros -->
+    <section class="card card--pad filters" aria-label="Filtros de regras" id="filtros">
+      <div class="filters__grid">
+        <label class="field" id="field-q">
+          <span class="field__label">Nome/ID</span>
+          <input class="field__input" id="f-q" type="text" placeholder="Digite o nome ou ID" autocomplete="off" spellcheck="false">
+          <button class="field__clear" id="q-clear" type="button" aria-label="Limpar busca"><i data-icon="x" data-cls="i-sm"></i></button>
+          <kbd aria-hidden="true">/</kbd>
+        </label>
+        <div id="dd-un">
+          <button class="field field--select" type="button" aria-haspopup="listbox" aria-expanded="false">
+            <span class="field__label">Unidade de Negócio</span>
+            <span class="field__value">Selecione a UN</span>
+            <i class="field__chev" data-icon="chevron-down" data-cls="i-sm"></i>
+          </button>
+        </div>
+        <div id="dd-fn">
+          <button class="field field--select" type="button" aria-haspopup="listbox" aria-expanded="false">
+            <span class="field__label">Função</span>
+            <span class="field__value">Selecione a função da regra</span>
+            <i class="field__chev" data-icon="chevron-down" data-cls="i-sm"></i>
+          </button>
+        </div>
+        <button class="btn btn--primary btn--icon filters__submit" id="btn-buscar" type="button" aria-label="Buscar regras"><i data-icon="search"></i></button>
+      </div>
+    </section>
+
+    <!-- Tabela -->
+    <section class="card table-wrap" id="resultados" aria-label="Resultados">
+      <div class="table-bar">
+        <div class="table-bar__left">
+          <span class="result-count" id="result-count" aria-live="polite"></span>
+          <div id="chips" class="table-bar__chips"></div>
+        </div>
+        <div class="table-bar__right">
+          <div class="seg" role="group" aria-label="Densidade da tabela">
+            <button type="button" data-density="comfortable" aria-pressed="true" aria-label="Confortável" title="Confortável"><i data-icon="rows" data-cls="i-sm"></i></button>
+            <button type="button" data-density="compact" aria-pressed="false" aria-label="Compacta" title="Compacta"><i data-icon="rows-compact" data-cls="i-sm"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <table class="data" id="tabela" data-density="comfortable">
+        <caption class="sr-only">Regras do motor de decisão</caption>
+        <colgroup><col class="c-nome"><col class="c-funcao"><col class="c-un"><col class="c-ident"><col class="c-acoes"></colgroup>
+        <thead>
+          <tr>
+            <th scope="col" data-col="nome" aria-sort="none"><button class="th-sort" type="button" data-sort="nome">Nome da Regra <i data-icon="sort" data-cls="i-sm"></i></button></th>
+            <th scope="col" data-col="funcao" aria-sort="none"><button class="th-sort" type="button" data-sort="funcao">Função <i data-icon="sort" data-cls="i-sm"></i></button></th>
+            <th scope="col" data-col="un" aria-sort="none"><button class="th-sort" type="button" data-sort="un">Unidade de Negócio <i data-icon="sort" data-cls="i-sm"></i></button></th>
+            <th scope="col" data-col="identificador" aria-sort="none"><button class="th-sort" type="button" data-sort="identificador">Identificador <i data-icon="sort" data-cls="i-sm"></i></button></th>
+            <th scope="col"><span class="sr-only">Ações</span></th>
+          </tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+
+      <div class="empty" id="empty" hidden>
+        <div class="empty__icon"><i data-icon="inbox"></i></div>
+        <h2 class="t-h3">Nenhuma regra encontrada</h2>
+        <p>Não há regras que correspondam aos filtros aplicados. Revise o nome, o ID, a unidade de negócio ou a função.</p>
+        <button class="btn btn--secondary" id="empty-clear" type="button">Limpar filtros</button>
+      </div>
+
+      <div class="table-foot" id="table-foot"></div>
+
+      <div class="card-foot">
+        <button class="btn btn--secondary" id="btn-home" type="button"><i data-icon="arrow-left" data-cls="i-sm"></i>Voltar para página inicial</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script>
+    AEGIS.initNav('regras');
+    AEGIS.initNotes([
+      { at: '#filtros', pos: 'left:-13px; top:-13px;', kind: 'R', title: 'Filtros', text: 'Três filtros da tela original (Nome/ID, Unidade de Negócio, Função). Mantido o rótulo embutido no campo, assinatura da interface original.' },
+      { at: '#resultados', pos: 'left:-13px; top:-13px;', kind: 'R', title: 'Tabela', text: 'Quatro colunas do modelo de objetos (Nome, Função, Unidade, Identificador), ordenação por coluna, rolagem infinita e menu “Abrir / Abrir externamente”.' },
+      { at: '.table-bar__left', pos: 'right:-34px; top:0;', kind: 'E', title: 'Filtros ativos', text: 'Chips removíveis, contagem de resultados e realce do termo buscado: tornam o estado dos filtros legível sem reabrir cada campo.' },
+      { at: '.table-bar__right', pos: 'left:-34px; top:0;', tip: 'left', kind: 'E', title: 'Densidade', text: 'Alternância confortável/compacta para quem audita muitas regras por vez.' }
+    ]);
+  </script>
+  <script src="assets/js/regras.js"></script>
+</body>
+</html>

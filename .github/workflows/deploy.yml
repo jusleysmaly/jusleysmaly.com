@@ -32,6 +32,7 @@ jobs:
             **/.git*/**
             **/.github/**
             **/CLAUDE.md
+            **/_internal-reference/**
               **/_template-reference/**
               **/template-reference.txt
               **/.claude/**

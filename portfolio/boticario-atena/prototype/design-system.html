@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fundamentos de design · AEGIS</title>
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <style>
+    .ds h2 { margin: var(--s-12) 0 var(--s-1); }
+    .ds .lead { color: var(--text-muted); margin-bottom: var(--s-5); max-width: 70ch; }
+    .grid { display: grid; gap: var(--s-4); }
+    .g-6 { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+    .g-3 { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+    .sw { border: 1px solid var(--line); border-radius: var(--r-md); overflow: hidden; background: #fff; }
+    .sw__c { height: 64px; }
+    .sw__m { padding: 8px 10px; font-size: var(--fs-caption); line-height: 1.4; }
+    .sw__m b { display: block; font-size: var(--fs-small); }
+    .sw__m code { font-family: var(--font-mono); color: var(--ink-600); }
+    .sect { padding: var(--s-6); }
+    .spec { display: block; gap: var(--s-2) var(--s-6); align-items: baseline; padding: var(--s-3) 0; border-bottom: 1px solid var(--line-soft); }
+    .spec:last-child { border-bottom: 0; }
+    .spec small { color: var(--text-muted); font-size: var(--fs-caption); font-family: var(--font-mono); }
+    .demo { display: flex; flex-wrap: wrap; gap: var(--s-3); align-items: center; }
+    .hero { background: var(--header-bg); color: #fff; border-radius: var(--r-lg); padding: var(--s-8); }
+    .hero p { opacity: .92; max-width: 64ch; margin-top: var(--s-2); }
+    .tag-note { display: inline-block; font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; padding: 2px 8px; border-radius: var(--r-pill); background: var(--warning-50); color: var(--warning-700); border: 1px solid var(--warning-100); vertical-align: middle; margin-left: var(--s-2); }
+    .tag-note--r { background: var(--brand-50); color: var(--brand-700); border-color: var(--brand-200); }
+    @media (max-width: 719px) { .spec { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body class="ds">
+  <header class="topbar">
+    <a class="brand" href="regras.html" aria-label="AEGIS"><img src="assets/img/aegis-logo-white.png" srcset="assets/img/aegis-logo-white.png 1x, assets/img/aegis-logo-white@3x.png 3x" alt="AEGIS" width="105" height="33"></a>
+    <div class="topbar__spacer"></div>
+    <a href="regras.html" class="btn btn--sm" style="color:#fff;border-color:rgba(255,255,255,.7)">Ver tela R1 · Regras</a>
+  </header>
+
+  <main class="page">
+    <div class="hero">
+      <div class="t-overline" style="color:#fff;opacity:.85">Fase 2 · Fundamentos de design</div>
+      <h1 class="t-h1" style="margin-top:8px">Sistema visual AEGIS</h1>
+      <p>Derivado da tela original sobrevivente: periwinkle no cabeçalho, índigo nas ações, Space Grotesk, superfícies brancas sobre cinza claro. Evoluído para densidade de dados, contraste AA e semântica de status que não depende só de cor.</p>
+    </div>
+
+    <h2 class="t-h2">Marca <span class="tag-note tag-note--r">Original recuperada</span></h2>
+    <p class="lead">Logotipo extraído do arquivo de identidade original do AEGIS (capa do Manual de Uso, versão branca para fundos escuros), sem redesenho, recoloração ou alteração de proporções. O recorte preserva o símbolo e o lettering exatamente como no arquivo-fonte.</p>
+    <section class="card sect">
+      <div class="grid g-3">
+        <div><div style="background:var(--header-bg);border-radius:var(--r-md);padding:28px;display:grid;place-items:center;height:120px"><img src="assets/img/aegis-logo-white.png" srcset="assets/img/aegis-logo-white.png 1x, assets/img/aegis-logo-white@3x.png 3x" alt="AEGIS" height="33"></div><p class="t-caption muted" style="margin-top:8px">Sobre o periwinkle do cabeçalho da aplicação</p></div>
+        <div><div style="background:var(--aegis-navy);border-radius:var(--r-md);padding:28px;display:grid;place-items:center;height:120px"><img src="assets/img/aegis-logo-white.png" srcset="assets/img/aegis-logo-white.png 1x, assets/img/aegis-logo-white@3x.png 3x" alt="AEGIS" height="46"></div><p class="t-caption muted" style="margin-top:8px">Sobre o navy do manual (<span class="mono">#011E38</span>), tamanho nativo do recorte</p></div>
+        <div><div style="background:var(--aegis-navy);border-radius:var(--r-md);padding:28px;display:grid;place-items:center;height:120px"><img src="assets/img/aegis-symbol-white.png" srcset="assets/img/aegis-symbol-white.png 1x, assets/img/aegis-symbol-white@3x.png 3x" alt="Símbolo AEGIS" height="46"></div><p class="t-caption muted" style="margin-top:8px">Símbolo isolado (mesmo recorte do arquivo-fonte)</p></div>
+      </div>
+      <ul class="muted" style="margin:var(--s-5) 0 0;padding-left:20px;display:grid;gap:6px">
+        <li><strong style="color:var(--ink-900)">Uso:</strong> apenas a versão branca, sobre fundos escuros ou saturados. Não recolorir, não redesenhar, não alterar proporções nem espaçamento interno.</li>
+        <li><strong style="color:var(--ink-900)">Arquivo-fonte:</strong> raster (146×46 px de 1:1 com a capa do manual). A versão <span class="mono">@3x</span> é o mesmo recorte reamostrado para telas de alta densidade. Para impressão ou ampliação, usar o vetor original da marca.</li>
+        <li><strong style="color:var(--ink-900)">Marca do grupo:</strong> a identidade do Grupo Boticário aparece no manual, mas não integra o cabeçalho da aplicação.</li>
+      </ul>
+    </section>
+
+    <h2 class="t-h2">1. Cor</h2>
+    <p class="lead">Extraída da tela original (<span class="mono">#7A8CCB</span> cabeçalho, <span class="mono">#626CC3</span> ação, <span class="mono">#F5F5F5</span> fundo). O cabeçalho foi aprofundado para <span class="mono">#6370BD</span> porque o original falha em contraste com texto branco (3,3:1 → 4,6:1).</p>
+    <div class="grid g-6" id="sw-brand"></div>
+    <div class="grid g-6" id="sw-ink" style="margin-top:var(--s-4)"></div>
+    <div class="grid g-6" id="sw-sem" style="margin-top:var(--s-4)"></div>
+
+    <h2 class="t-h2">2. Tipografia</h2>
+    <p class="lead">Space Grotesk (identificada na tela original) para interface e IBM Plex Mono para nomes de regra, identificadores e protocolos. Algarismos tabulares nas tabelas.</p>
+    <section class="card sect">
+      <div class="spec"><div class="t-h1">Decisão em análise<br><small>H1 · 28/35 · 600 · −2%</small></div></div>
+      <div class="spec"><div class="t-h2">Análise gerada pela regra de crédito<br><small>H2 · 22/28 · 600</small></div></div>
+      <div class="spec"><div class="t-h3">Dados do consumidor<br><small>H3 · 18/25 · 600</small></div></div>
+      <div class="spec"><div>Corpo: filtros, formulários e texto corrido da interface.<br><small>Body · 14/22 · 400</small></div></div>
+      <div class="spec"><div class="t-small">Célula de tabela e metadados de linha.<br><small>Small · 13 · 400/500</small></div></div>
+      <div class="spec"><div class="mono">ConsultaBureauCreditoIdt · RG-571741 · 02FE986B…<br><small style="font-family:var(--font-mono)">Mono · 13 · 400/500</small></div></div>
+      <div class="spec"><div class="t-overline">Rótulo de seção</div></div>
+    </section>
+
+    <h2 class="t-h2">3. Espaçamento e forma</h2>
+    <p class="lead">Base de 4 px. Raios pequenos (4–10 px) e elevação apenas em camadas flutuantes (menus, gavetas, modais); superfícies planas separadas por linhas finas.</p>
+    <section class="card sect demo" id="space"></section>
+
+    <h2 class="t-h2">4. Ações e campos</h2>
+    <section class="card sect stack">
+      <div class="demo">
+        <button class="btn btn--primary">Primário</button>
+        <button class="btn btn--secondary">Secundário</button>
+        <button class="btn btn--ghost">Ghost</button>
+        <button class="btn btn--danger">Destrutivo</button>
+        <button class="btn btn--primary" disabled>Desabilitado</button>
+        <button class="btn btn--primary btn--sm">Pequeno</button>
+      </div>
+      <div class="demo" style="align-items:stretch">
+        <label class="field" style="width:300px"><span class="field__label">Nome/ID</span><input class="field__input" placeholder="Digite o nome ou ID"></label>
+        <button class="field field--select" style="width:300px" type="button"><span class="field__label">Função</span><span class="field__value">Selecione a função</span><i class="field__chev" data-icon="chevron-down" data-cls="i-sm"></i></button>
+      </div>
+      <p class="t-caption muted">O campo com rótulo embutido (“Nome/ID: Digite…”) é a assinatura da interface original e foi preservado.</p>
+    </section>
+
+    <h2 class="t-h2">5. Tags de função <span class="tag-note tag-note--r">Reconstruído</span></h2>
+    <p class="lead">Categorias da regra (não são status). Cor + forma do marcador (quadrado, losango, círculo) para não depender só de matiz.</p>
+    <section class="card sect demo">
+      <span class="tag" data-cat="Originação">Originação</span>
+      <span class="tag" data-cat="Consulta">Consulta</span>
+      <span class="tag" data-cat="Majoração">Majoração</span>
+    </section>
+
+    <h2 class="t-h2">6. Status e risco <span class="tag-note">Proposto · Fase 3</span></h2>
+    <p class="lead">Os wireframes usam pontos coloridos (verde, vermelho, preto; laranja para risco médio). Aqui, cada estado ganha ícone de forma própria e rótulo: <strong>Fraude</strong> é visualmente distinto de <strong>Reprovado</strong> mesmo em escala de cinza. O risco usa um medidor de três níveis.</p>
+    <section class="card sect stack">
+      <div class="demo">
+        <span class="status status--approved"><i data-icon="circle-check"></i>Aprovado</span>
+        <span class="status status--rejected"><i data-icon="circle-x"></i>Reprovado</span>
+        <span class="status status--fraud"><i data-icon="shield-alert"></i>Fraude</span>
+        <span class="status status--pending"><i data-icon="clock"></i>Pendente</span>
+        <span class="status status--active"><span class="pulse"></span>Em atendimento</span>
+        <span class="status status--done"><i data-icon="check"></i>Finalizado</span>
+      </div>
+      <div class="demo" style="gap:var(--s-8)">
+        <span class="risk risk--low"><span class="risk__bars"><i></i><i></i><i></i></span>Baixo</span>
+        <span class="risk risk--mid"><span class="risk__bars"><i></i><i></i><i></i></span>Médio</span>
+        <span class="risk risk--high"><span class="risk__bars"><i></i><i></i><i></i></span>Alto</span>
+      </div>
+    </section>
+
+    <h2 class="t-h2">7. Padrões já resolvidos na tela R1</h2>
+    <section class="card sect">
+      <ul class="muted" style="margin:0;padding-left:20px;display:grid;gap:6px">
+        <li><strong style="color:var(--ink-900)">Tabela:</strong> cabeçalho fixo, ordenação por coluna com <span class="mono">aria-sort</span>, realce do termo buscado, densidade confortável/compacta, navegação por teclado (↑ ↓ Enter), cópia de identificador ao passar o mouse.</li>
+        <li><strong style="color:var(--ink-900)">Filtros:</strong> seleção múltipla com contagem, chips removíveis, atalho <span class="mono">/</span> para buscar.</li>
+        <li><strong style="color:var(--ink-900)">Camadas:</strong> menu de linha e menu lateral com foco gerenciado e <span class="mono">Esc</span> para fechar.</li>
+        <li><strong style="color:var(--ink-900)">Responsivo:</strong> 1440 → tablet (filtros em 2 colunas) → celular (linhas viram cartões).</li>
+        <li><strong style="color:var(--ink-900)">Estados:</strong> carregando (skeleton e spinner de rolagem infinita), vazio e fim de lista.</li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="assets/js/ui.js"></script>
+  <script>
+    const sw = (id, items) => document.getElementById(id).innerHTML = items.map(([n, v, note]) =>
+      `<div class="sw"><div class="sw__c" style="background:${v}"></div><div class="sw__m"><b>${n}</b><code>${v}</code>${note ? `<br>${note}` : ''}</div></div>`).join('');
+    sw('sw-brand', [['brand-50','#F1F3FB'],['brand-100','#E4E7F7'],['brand-300','#A8B0E3'],['brand-500','#626CC3','Ação primária (original)'],['brand-600','#4F59AE','Hover · texto de marca'],['header','#6370BD','Cabeçalho · AA com branco'],['brand-800','#2F366E'],['aegis-navy','#011E38','Fundo do manual de identidade']]);
+    sw('sw-ink', [['page','#F5F6F9','Fundo de página'],['surface','#FFFFFF','Superfície'],['line','#E3E5EC','Linhas'],['ink-600','#646A82','Texto secundário'],['ink-900','#171A2B','Texto principal']]);
+    sw('sw-sem', [['success','#17703F','Aprovado'],['danger','#A32117','Reprovado'],['warning','#8F4B00','Pendente / alerta'],['info','#0B6178','Informativo'],['fraud','#171A2B','Fraude'],['signal','#E8590C','Notificação (original)']]);
+    document.getElementById('space').innerHTML = [4,8,12,16,24,32,48].map(n => `<div style="text-align:center"><div style="width:${n}px;height:${n}px;background:var(--brand-500);border-radius:2px;margin:0 auto 6px"></div><span class="t-caption mono">${n}</span></div>`).join('')
+      + '<span style="width:24px"></span>' + [['4','--r-sm'],['6','--r-md'],['10','--r-lg'],['999','pill']].map(([r,l]) => `<div style="text-align:center"><div style="width:56px;height:36px;border:1.5px solid var(--brand-500);border-radius:${r}px;margin:0 auto 6px"></div><span class="t-caption mono">${l}</span></div>`).join('');
+  </script>
+</body>
+</html>

@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AEGIS · UI Craft Showcase</title>
+  <meta name="description" content="AEGIS (Atenda) UI showcase: interfaces rebuilt in HTML, CSS and JavaScript, rendered live.">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/showcase.css">
+</head>
+<body class="sc">
+
+<header class="sc-nav">
+  <div class="sc-nav__in">
+    <a class="sc-nav__brand" href="#top"><i><img src="assets/img/aegis-symbol-white.png" alt="" width="14" height="14"></i>AEGIS <span style="color:var(--sc-mute);font-weight:500">UI Craft</span></a>
+    <ul id="sc-menu">
+      <li><a href="#overview"><b>01</b>Overview</a></li>
+      <li><a href="#details"><b>02</b>Details</a></li>
+      <li><a href="#interaction"><b>03</b>Interaction</a></li>
+      <li><a href="#system"><b>04</b>System</a></li>
+    </ul>
+    <a class="sc-nav__proto" href="mesa.html">Open full prototype →</a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ================= HERO ================= -->
+<section class="sc-hero">
+  <div class="sc-wrap">
+    <div class="sc-over sc-rv">AEGIS · Atenda — credit decision engine</div>
+    <h1 class="sc-rv" style="--d:80ms">UI <span>Craft</span></h1>
+    <div class="sc-hero__lede">
+      <p class="sc-rv" style="--d:160ms">An operations interface for deciding credit applications, rebuilt in HTML, CSS and JavaScript. Every screen below is actually running.</p>
+      <dl class="sc-meta sc-rv" style="--d:240ms">
+        <div><dt>Product</dt><dd>AEGIS (Atenda)</dd></div>
+        <div><dt>Team</dt><dd>Credit Squad</dd></div>
+        <div><dt>Role</dt><dd>Product Design · UI</dd></div>
+        <div><dt>Scope</dt><dd>Rules · Decision Desk<br>Application detail · Case handling</dd></div>
+        <div><dt>Stack</dt><dd>Plain HTML · CSS · JS</dd></div>
+        <div><dt>Data</dt><dd>Fictional and anonymized</dd></div>
+      </dl>
+    </div>
+  </div>
+  <div class="sc-wrap">
+    <div class="sc-hero__stage">
+      <div class="sc-screen sc-screen--a sc-rv" style="--d:300ms">
+        <div class="sc-chrome"><i></i><i></i><i></i><span>aegis · decision desk</span></div>
+        <div class="sc-vp" data-src="mesa.html#embed" data-region="0,0,1440,900" data-region-m="0,0,780,900" data-title="Decision Desk — queue"></div>
+      </div>
+      <div class="sc-screen sc-screen--b sc-rv" style="--d:420ms">
+        <div class="sc-vp" data-src="mesa.html#embed&caso=90272&demo=confirmacao" data-region="390,280,660,420" data-h="900" data-title="Case handling confirmation"></div>
+      </div>
+    </div>
+    <div class="sc-legend">
+      <span><em class="sc-tag">Rebuilt</em> from the original screen and wireframes</span>
+      <span><em class="sc-tag sc-tag--e">Evolution</em> visual refinement of what already existed</span>
+      <span><em class="sc-tag sc-tag--p">Proposal</em> an extension not present in the wireframes</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 01 OVERVIEW ================= -->
+<section class="sc-sec" id="overview" data-sec>
+  <div class="sc-wrap">
+    <div class="sc-sec__head">
+      <div class="sc-rv"><div class="sc-sec__no">01</div><h2>Interface overview</h2></div>
+      <p class="sc-rv" style="--d:100ms">Three product screens at full scale. The same navigation, header and table language run through all of them.</p>
+    </div>
+
+    <div class="sc-ov">
+      <div class="sc-ov__a-cap sc-rv">
+        <div class="sc-cap">
+          <div class="sc-cap__t"><span class="sc-cap__n">01.1</span><span class="sc-tag">Rebuilt</span><span class="sc-tag sc-tag--e">Evolution</span></div>
+          <h3>Decision Desk</h3>
+          <p>A queue of pending applications per policy and a history of those already decided. Application, applicant, contact, amount, risk and time in queue in a single read.</p>
+        </div>
+      </div>
+      <div class="sc-ov__a sc-rv" style="--d:100ms">
+        <div class="sc-sw" role="group" aria-label="Desk view">
+          <button type="button" aria-pressed="true" data-target="vp-desk" data-src="mesa.html#embed">Queue</button>
+          <button type="button" aria-pressed="false" data-target="vp-desk" data-src="mesa.html#embed&view=hist">History</button>
+        </div>
+        <div class="sc-screen">
+          <div class="sc-chrome"><i></i><i></i><i></i><span>aegis · decision desk</span></div>
+          <div class="sc-vp" id="vp-desk" data-live data-src="mesa.html#embed" data-region="0,0,1440,900" data-region-m="0,0,780,900" data-title="Decision Desk"></div>
+        </div>
+      </div>
+
+      <div class="sc-ov__b sc-rv">
+        <div class="sc-screen">
+          <div class="sc-chrome"><i></i><i></i><i></i><span>aegis · rules</span></div>
+          <div class="sc-vp" data-live data-src="regras.html#embed" data-region="0,0,1440,900" data-region-m="0,0,780,900" data-title="Rules"></div>
+        </div>
+        <div class="sc-cap">
+          <div class="sc-cap__t"><span class="sc-cap__n">01.2</span><span class="sc-tag">Rebuilt</span><span class="sc-tag sc-tag--e">Evolution</span></div>
+          <h3>Rules</h3>
+          <p>The 255 rules run by the engine, searchable by name or ID, business unit and function. Column sorting, table density and a row menu.</p>
+        </div>
+      </div>
+
+      <div class="sc-ov__c sc-rv" style="--d:140ms">
+        <div class="sc-screen">
+          <div class="sc-chrome"><i></i><i></i><i></i><span>aegis · application #90272</span></div>
+          <div class="sc-vp" data-live data-src="mesa.html#embed&caso=90272" data-region="0,0,1440,900" data-region-m="0,230,780,670" data-title="Application detail"></div>
+        </div>
+        <div class="sc-cap">
+          <div class="sc-cap__t"><span class="sc-cap__n">01.3</span><span class="sc-tag">Rebuilt</span><span class="sc-tag sc-tag--e">Evolution</span><span class="sc-tag sc-tag--p">Proposal</span></div>
+          <h3>Application detail</h3>
+          <p>The analysis produced by the credit rule, applicant data and external lookups by bureau, with the case-handling bar always within reach. View JSON and Download report are proposed extensions.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 02 DETAILS ================= -->
+<section class="sc-sec sc-dark" id="details" data-sec>
+  <div class="sc-wrap">
+    <div class="sc-sec__head">
+      <div class="sc-rv"><div class="sc-sec__no">02</div><h2>Interface details</h2></div>
+      <p class="sc-rv" style="--d:100ms">Close-ups of the real screens: tables, filters, navigation, indicators and the hierarchy of a credit analysis. Click any close-up to enlarge it.</p>
+    </div>
+
+    <div class="sc-dt">
+      <figure class="c1 sc-rv" style="margin:0">
+        <div class="sc-lens" tabindex="0" role="button" aria-label="Enlarge: filters and table">
+          <div class="sc-vp" data-src="mesa.html#embed" data-region="352,250,1008,400" data-title="Filters and table"></div><span class="sc-lens__zoom">+</span>
+        </div>
+        <figcaption class="sc-cap"><div class="sc-cap__t"><span class="sc-cap__n">02.1</span><span class="sc-tag">Rebuilt</span></div><h3>Filters and table</h3><p>The field with an embedded label, a signature of the original interface, was kept. Each application takes two lines: the main data and its context.</p></figcaption>
+      </figure>
+      <figure class="c2 sc-rv" style="margin:0; --d:100ms">
+        <div class="sc-lens" tabindex="0" role="button" aria-label="Enlarge: risk and outcome">
+          <div class="sc-vp" data-src="mesa.html#embed&view=hist" data-region="1040,418,320,360" data-title="Risk and outcome"></div><span class="sc-lens__zoom">+</span>
+        </div>
+        <figcaption class="sc-cap"><div class="sc-cap__t"><span class="sc-cap__n">02.2</span><span class="sc-tag sc-tag--e">Evolution</span></div><h3>Risk and outcome</h3><p>A three-level meter and statuses with an icon and a label. Fraud stands apart from Rejected even in grayscale.</p></figcaption>
+      </figure>
+
+      <figure class="c3 sc-rv" style="margin:0">
+        <div class="sc-lens" tabindex="0" role="button" aria-label="Enlarge: navigation and hierarchy">
+          <div class="sc-vp" data-src="mesa.html#embed" data-region="0,0,860,250" data-title="Navigation and hierarchy"></div><span class="sc-lens__zoom">+</span>
+        </div>
+        <figcaption class="sc-cap"><div class="sc-cap__t"><span class="sc-cap__n">02.3</span><span class="sc-tag">Rebuilt</span><span class="sc-tag sc-tag--e">Evolution</span></div><h3>Navigation and hierarchy</h3><p>A periwinkle header, deepened for AA contrast (from 3.3:1 to 4.6:1), breadcrumb, page title and case tabs.</p></figcaption>
+      </figure>
+      <figure class="c4 sc-rv" style="margin:0; --d:100ms">
+        <div class="sc-lens" tabindex="0" role="button" aria-label="Enlarge: credit rule analysis">
+          <div class="sc-vp" data-src="mesa.html#embed&caso=90272" data-region="80,516,525,430" data-h="1300" data-title="Credit rule analysis"></div><span class="sc-lens__zoom">+</span>
+        </div>
+        <figcaption class="sc-cap"><div class="sc-cap__t"><span class="sc-cap__n">02.4</span><span class="sc-tag sc-tag--e">Evolution</span></div><h3>Rule analysis</h3><p>Type, priority and location of each item, with an icon per severity, a filter by type and a count.</p></figcaption>
+      </figure>
+
+      <figure class="c5 sc-rv" style="margin:0">
+        <div class="sc-lens" tabindex="0" role="button" aria-label="Enlarge: application header">
+          <div class="sc-vp" data-src="mesa.html#embed&caso=90272" data-region="80,250,1280,250" data-h="1300" data-title="Application header"></div><span class="sc-lens__zoom">+</span>
+        </div>
+        <figcaption class="sc-cap"><div class="sc-cap__t"><span class="sc-cap__n">02.5</span><span class="sc-tag">Rebuilt</span><span class="sc-tag sc-tag--p">Proposal</span></div><h3>Application header</h3><p>Case-handling state, rule outcome, identifier, proposal, date and applicant, with quick copy. Download report and View JSON are proposals.</p></figcaption>
+      </figure>
+
+      <figure class="c6 sc-rv" style="margin:0">
+        <div class="sc-lens" tabindex="0" role="button" aria-label="Enlarge: Receita Federal lookup">
+          <div class="sc-vp" data-src="mesa.html#embed&caso=90272" data-region="625,516,735,514" data-h="1300" data-title="Receita Federal lookup"></div><span class="sc-lens__zoom">+</span>
+        </div>
+        <figcaption class="sc-cap"><div class="sc-cap__t"><span class="sc-cap__n">02.6</span><span class="sc-tag">Rebuilt</span></div><h3>External lookups</h3><p>One tab per bureau. Receita Federal reproduces the wireframe fields; the other tabs show a summary or an empty state.</p></figcaption>
+      </figure>
+      <figure class="c7 sc-rv" style="margin:0; --d:100ms">
+        <div class="sc-lens" tabindex="0" role="button" aria-label="Enlarge: rules list">
+          <div class="sc-vp" data-src="regras.html#embed" data-region="80,219,1280,430" data-title="Rules list"></div><span class="sc-lens__zoom">+</span>
+        </div>
+        <figcaption class="sc-cap"><div class="sc-cap__t"><span class="sc-cap__n">02.7</span><span class="sc-tag">Rebuilt</span><span class="sc-tag sc-tag--e">Evolution</span></div><h3>Rules: filters and rows</h3><p>Function as a tag with its own color and marker shape, identifier in IBM Plex Mono and row actions on demand.</p></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 03 INTERACTION ================= -->
+<section class="sc-sec" id="interaction" data-sec>
+  <div class="sc-wrap">
+    <div class="sc-sec__head">
+      <div class="sc-rv"><div class="sc-sec__no">03</div><h2>Interaction patterns</h2></div>
+      <p class="sc-rv" style="--d:100ms">Menus, filters, modals, drawers and the confirmation of a decision. Pick a state or play the sequence; then click Interact and use the real screen.</p>
+    </div>
+
+    <div class="sc-ix" id="sc-ix">
+      <div class="sc-ix__list sc-rv">
+        <ol id="sc-states">
+          <li><button class="sc-ix__btn" type="button" aria-pressed="true" data-src="regras.html#embed&demo=menu" data-tags="r"><b>01</b><strong>Row menu</strong><span></span><p>Rule actions: Open and Open externally, with keyboard navigation.</p></button></li>
+          <li><button class="sc-ix__btn" type="button" aria-pressed="false" data-src="regras.html#embed&demo=filtro" data-tags="r,e"><b>02</b><strong>Function filter</strong><span></span><p>Multiple selection in a dropdown, with a count and removable chips.</p></button></li>
+          <li><button class="sc-ix__btn" type="button" aria-pressed="false" data-src="mesa.html#embed&caso=90272&demo=iniciar" data-tags="r"><b>03</b><strong>Start case</strong><span></span><p>Confirmation with the applicant's CPF before taking on the application.</p></button></li>
+          <li><button class="sc-ix__btn" type="button" aria-pressed="false" data-src="mesa.html#embed&caso=90272&demo=motivo" data-tags="r,e"><b>04</b><strong>Decision and reason</strong><span></span><p>Approved, Fraud or Rejected. The reason depends on the decision, and Save is enabled only when both are set.</p></button></li>
+          <li><button class="sc-ix__btn" type="button" aria-pressed="false" data-src="mesa.html#embed&caso=90272&demo=arquivos" data-tags="r"><b>05</b><strong>Uploaded files</strong><span></span><p>ID document (front and back) and a selfie to check biometrics. Illustrative images.</p></button></li>
+          <li><button class="sc-ix__btn" type="button" aria-pressed="false" data-src="mesa.html#embed&caso=90272&demo=json" data-tags="p"><b>06</b><strong>View JSON</strong><span></span><p>Side drawer with the formatted execution JSON and one-click copy.</p></button></li>
+          <li><button class="sc-ix__btn" type="button" aria-pressed="false" data-src="mesa.html#embed&caso=90272&demo=confirmacao" data-tags="r"><b>07</b><strong>Confirmation</strong><span></span><p>Case completed successfully. Start a new case?</p></button></li>
+        </ol>
+        <div class="sc-ix__ctrl">
+          <button class="sc-btn" id="sc-play" type="button" aria-pressed="false"><span aria-hidden="true">▶</span><span>Play sequence</span></button>
+        </div>
+      </div>
+      <div class="sc-rv" style="--d:120ms">
+        <div class="sc-screen">
+          <div class="sc-chrome"><i></i><i></i><i></i><span id="sc-ix-label">aegis · regras</span></div>
+          <div class="sc-vp" id="vp-ix" data-live data-src="regras.html#embed&demo=menu" data-region="0,0,1440,900" data-region-m="0,0,780,900" data-title="Interaction states"></div>
+        </div>
+        <div class="sc-ix__tags" id="sc-ix-tags"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 04 SYSTEM ================= -->
+<section class="sc-sec" id="system" data-sec>
+  <div class="sc-wrap">
+    <div class="sc-sec__head">
+      <div class="sc-rv"><div class="sc-sec__no">04</div><h2>Visual system</h2></div>
+      <p class="sc-rv" style="--d:100ms">The screens come from one shared set of tokens and components. What you see here is exactly what the interfaces above use, with no redesign.</p>
+    </div>
+
+    <div class="sc-vs">
+      <div class="sc-vs__intro sc-rv">
+        <div class="sc-over">Principles</div>
+        <ul>
+          <li><b>Derived from the original screen</b>Periwinkle in the header, indigo for actions, Space Grotesk and white surfaces on light gray.</li>
+          <li><b>Status by shape, color and label</b>Each state has its own icon. Color reinforces meaning but never carries it alone.</li>
+          <li><b>Density with breathing room</b>A 4 px base, thin rules instead of boxes, and elevation only on floating layers: menus, drawers and modals.</li>
+          <li><b>Identifiers in mono</b>IBM Plex Mono for IDs, protocols and rule names; tabular figures in tables.</li>
+        </ul>
+        <p class="sc-vs__link"><a href="design-system.html">See the full foundations page →</a></p>
+      </div>
+
+      <div class="sc-vs__board">
+        <div class="sc-panel sc-rv">
+          <h3>Color <span class="sc-tag">Tokens</span></h3>
+          <div class="sc-pal" id="sc-pal"></div>
+        </div>
+        <div class="sc-panel sc-rv">
+          <h3>Typography <span class="sc-tag">Space Grotesk · IBM Plex Mono</span></h3>
+          <div class="sc-type">
+            <div class="sc-type__aa">Aa<small>Space Grotesk · 400–700</small></div>
+            <div class="sc-type__scale">
+              <div><span class="t-h1" style="font-size:28px;line-height:1.2">Decision under review</span><small>H1 · 28/35 · 600</small></div>
+              <div><span class="t-h2">Rule analysis</span><small>H2 · 22/28 · 600</small></div>
+              <div><span class="t-h3">Consumer data</span><small>H3 · 18/25 · 600</small></div>
+              <div><span>Filters and forms</span><small>Body · 14/22 · 400</small></div>
+              <div><span class="mono">ConsultaBureauCreditoIdt</span><small>Mono · 13 · 400</small></div>
+            </div>
+          </div>
+        </div>
+        <div class="sc-panel sc-rv">
+          <h3>Components <span class="sc-tag">The same as in the screens</span></h3>
+          <div class="sc-comp">
+            <div class="row">
+              <button class="btn btn--primary" type="button">Primary</button>
+              <button class="btn btn--secondary" type="button">Secondary</button>
+              <button class="btn btn--ghost" type="button">Ghost</button>
+              <button class="btn btn--danger" type="button">Destructive</button>
+              <button class="btn btn--primary" type="button" disabled>Disabled</button>
+            </div>
+            <div class="row" style="align-items:stretch">
+              <label class="field"><span class="field__label">Name/ID</span><input class="field__input" placeholder="Enter a name or ID"></label>
+              <button class="field field--select" type="button"><span class="field__label">Function</span><span class="field__value">Select a function</span><i class="field__chev" data-icon="chevron-down" data-cls="i-sm"></i></button>
+            </div>
+            <div class="row">
+              <span class="tag" data-cat="Originação">Origination</span>
+              <span class="tag" data-cat="Consulta">Lookup</span>
+              <span class="tag" data-cat="Majoração">Limit increase</span>
+              <span class="chip">Function: <strong>Lookup</strong><button type="button" aria-label="Remove"><i data-icon="x" data-cls="i-sm"></i></button></span>
+            </div>
+            <div class="row">
+              <span class="status status--approved"><i data-icon="circle-check"></i>Approved</span>
+              <span class="status status--rejected"><i data-icon="circle-x"></i>Rejected</span>
+              <span class="status status--fraud"><i data-icon="shield-alert"></i>Fraud</span>
+              <span class="status status--pending"><i data-icon="clock"></i>Pending</span>
+              <span class="status status--active"><span class="pulse"></span>In progress</span>
+              <span class="status status--done"><i data-icon="check"></i>Completed</span>
+            </div>
+            <div class="row" style="gap:32px">
+              <span class="risk risk--low"><span class="risk__bars"><i></i><i></i><i></i></span>Low</span>
+              <span class="risk risk--mid"><span class="risk__bars"><i></i><i></i><i></i></span>Medium</span>
+              <span class="risk risk--high"><span class="risk__bars"><i></i><i></i><i></i></span>High</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="sc-foot">
+  <div class="sc-wrap">
+    <div class="sc-foot__in">
+      <h2>Explore the full prototype.</h2>
+      <nav aria-label="Prototype">
+        <a href="regras.html">Rules <span>→</span></a>
+        <a href="mesa.html">Decision Desk <span>→</span></a>
+        <a href="design-system.html">Design foundations <span>→</span></a>
+      </nav>
+    </div>
+    <p class="sc-note">Interfaces rebuilt from a screenshot of the original screen and five annotated wireframes, as the original design files were lost. Clients were anonymized (Brand A and Brand B), and all data, names, CPFs and emails are fictional. Items marked as Proposal did not exist in the wireframes.</p>
+  </div>
+</footer>
+</main>
+
+<dialog class="sc-zoom" id="sc-zoom" aria-label="Enlarged detail">
+  <div class="sc-zoom__in"><div class="sc-zoom__box" id="sc-zoom-box"></div></div>
+  <div class="sc-zoom__bar"><span id="sc-zoom-t"></span><button type="button" id="sc-zoom-x">Close (Esc)</button></div>
+</dialog>
+
+<script src="assets/js/ui.js"></script>
+<script src="assets/js/showcase.js"></script>
+</body>
+</html>
